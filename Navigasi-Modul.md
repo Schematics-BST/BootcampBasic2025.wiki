@@ -1,1 +1,0 @@
-**Untuk navigasi dalam modul ini, gunakan fitur Pages di atas**
