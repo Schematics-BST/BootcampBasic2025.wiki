@@ -1,5 +1,9 @@
 ## Daftar Isi
 1. Percabangan If-Else
 2. Switch Case
-3. Perulangan For
-4. Perulangan While
+Perulangan
+1. Perulangan While
+2. Perulangan For
+3. Perulangan Bersarang/Nested
+4. Break
+5. Continue
