@@ -1,16 +1,16 @@
 # Daftar Isi
 1. Array
-    1.1. Pengertian Array
-    1.2. Deklarasi Array
-    1.3. Dimensi Array
+    1. Pengertian Array
+    2. Deklarasi Array
+    3. Dimensi Array
 2. String
-    2.1. Pengertian String
-    2.2. Operasi Dasar String
+    1. Pengertian String
+    2. Operasi Dasar String
 3. Fungsi
-    3.1. Pengertian Fungsi
-    3.2. Deklarasi Fungsi
-    3.3. Parameter dan Return Values
-    3.4. Fungsi Rekursi
+    1. Pengertian Fungsi
+    2. Deklarasi Fungsi
+    3. Parameter dan Return Values
+    4. Fungsi Rekursi
 
 # 1. Array
 
