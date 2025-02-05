@@ -2,7 +2,7 @@
 
 ## Daftar Isi
 
-**Modul 0: Pengenalan**
+### Modul 0: Pengenalan
 1. Pengenalan Pemrograman
 2. Bahsa C dan C++
 3. Pengenalan Compiler
@@ -34,7 +34,7 @@
     6. Operator Increment dan Decrement
     7. Operator Lain
 
-**Modul 1: Control FLow (Percabangan & Perulangan)**
+### Modul 1: Control FLow (Percabangan & Perulangan)
 1. Percabangan 
     1. Percabangan If-Else
     2. Percabangan Switch-Case
@@ -44,7 +44,7 @@
     3. Perulangan For
     4. Perulangan Nested
 
-**Modul 2: Array, String, dan Fungsi**
+### Modul 2: Array, String, dan Fungsi
 1. Array
     1. Pengertian Array
     2. Deklarasi Array
@@ -58,7 +58,7 @@
     3. Parameter dan Return Values
     4. Fungsi Rekursi
 
-**Modul 3: Pointer dan Struct**
+### Modul 3: Pointer dan Struct
 1. Pointer
     1. Pengertian Pointer
     2. Variabel Pointer
@@ -68,7 +68,7 @@
     2. Deklarasi dan Variable
     3. Array of Struct
 
-**Modul X: Instalasi C/C++**
+### Modul X: Instalasi C/C++
 1. Pengenalan MinGW
 2. Instalasi MinGW
 3. IDE untuk C/C++
