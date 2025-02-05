@@ -7,12 +7,42 @@
 2. Bahsa C dan C++
 3. Pengenalan Compiler
 4. Struktur Dasar C dan C++
+    1. Contoh Program: "Hello World"
+    2. Struktur Program
+    3. Komentar
+5. Keyword
+6. Variabel
+    1. Pengenalan Variabel
+    2. Identifier
+    3. Deklarasi dan Definisi Variabel
+    4. Inisialisasi Variabel
+    5. Pengisian Nilai pada Variabel
+7. Konstanta dan Literal
+    1. Bilangan Bulat
+    2. Bilangan Real (Float)
+    3. Karakter
+    4. String
+8. Input dan Output
+    1. Input
+    2. Output
+9. Operator
+    1. Operator Assignment
+    2. Operator Aritmatika
+    3. Operator Relasional
+    4. Operator Logika
+    5. Operator Bitwise
+    6. Operator Increment dan Decrement
+    7. Operator Lain
 
 **Modul 1: Control FLow (Percabangan & Perulangan)**
-1. Percabangan If-Else
-2. Switch Case
-3. Perulangan For
-4. Perulangan While
+1. Percabangan 
+    1. Percabangan If-Else
+    2. Percabangan Switch-Case
+2. Perulangan
+    1. Perulangan While
+    2. Perulangan Do-While
+    3. Perulangan For
+    4. Perulangan Nested
 
 **Modul 2: Array, String, dan Fungsi**
 1. Array
@@ -31,7 +61,7 @@
 **Modul 3: Pointer dan Struct**
 1. Pointer
     1. Pengertian Pointer
-    2. Pointer Variable
+    2. Variabel Pointer
     3. Pointer Array dan Fungsi
 2. Struct
     1. Pengertian Struct
@@ -41,5 +71,4 @@
 **Modul X: Instalasi C/C++**
 1. Pengenalan MinGW
 2. Instalasi MinGW
-
-
+3. IDE untuk C/C++
