@@ -7,7 +7,7 @@
     2. Struktur Program
     3. Komentar
 5. Keyword
-    2. Pengenalan Keyword
+    1. Pengenalan Keyword
 5. Variabel
     1. Pengenalan Variabel
     2. Identifier
