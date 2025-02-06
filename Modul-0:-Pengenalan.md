@@ -20,6 +20,14 @@
 8. Input dan Output
     1. Input
     2. Output
+9. Operator
+    1. Operator Assignment
+    2. Operator Aritmatika
+    3. Operator Relasional
+    4. Operator Logika
+    5. Operator Bitwise
+    6. Operator Increment dan Decrement
+    7. Operator Lain
 
 # 1. Pengenalan Pemrograman
 *Pada bagian ini, pembaca akan diperkenalkan dengan konsep pemrograman*
