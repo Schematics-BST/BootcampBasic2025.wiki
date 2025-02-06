@@ -7,7 +7,6 @@
     2. Struktur Program
     3. Komentar
 5. Keyword
-    1. Pengenalan Keyword
 6. Variabel dan Identifier
     1. Pengenalan Variabel
     2. Deklarasi dan Definisi Variabel
