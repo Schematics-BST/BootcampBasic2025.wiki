@@ -77,5 +77,16 @@
 ## 8.2. Output
 *Jelaskanlah Output menggunakan printf() dan berikanlah contoh program menggunakan printf()*
 
+# 9. Operator
+*Jelaskanlah apa itu Operator, pada semua subbab dibawah berikanlah penjelasan jenis operator dan berikanlah contoh*
+## 9.1. Operator Assignment
+## 9.1. Operator Aritmatika
+## 9.1. Operator Relasional
+## 9.1. Operator Logika
+## 9.1. Operator Bitwise
+## 9.1. Operator Increment dan Decrement
+## 9.1. Operator Lain
+
+
 
 
