@@ -6,7 +6,6 @@
     1. Contoh Program : "Hello World"
     2. Struktur Program
     3. Komentar
-4. Keyword
 5. Variabel dan Identifier
     1. Pengenalan Variabel
     2. Deklarasi dan Definisi Variabel
