@@ -1,6 +1,6 @@
 ## Daftar Isi
 
-1. Struktur Dasar C dan C++
+1. Struktur Umum
     1. Contoh Program : "Hello World"
     2. Struktur Program
     3. Komentar
