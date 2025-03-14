@@ -6,10 +6,9 @@
     3. Komentar
 2. Keyword
 3. Variabel
-    1. Pengenalan Variabel
-    2. Deklarasi dan Definisi Variabel
-    3. Pengisian Nilai pada Variabel
-    4. Inisialisasi Variabel 
+    1. Deklarasi dan Definisi Variabel
+    2. Pengisian Nilai pada Variabel
+    3. Inisialisasi Variabel 
 4. Konstanta dan Literal
     1. Bilangan Bulat
     2. Bilang Real (Float)
@@ -42,13 +41,12 @@
 *Pada bagian ini jelaskan kata kata khusus yang sudah dipesan/reserved pada bahasa pemrograman seperti continue, char, case, break dan lain lain*
 
 # 3. Variabel dan Identifier
-## 3.1. Pengenalan Variabel
 *Pada bagian ini jelaskanlah apa itu variabel ke peserta*
-## 3.2. Deklarasi dan definisi Variabel
+## 3.1. Deklarasi dan definisi Variabel
 *Pada bagian ini jelaskanlah cara mendefinisikan dan medeklarasikan variabel beserta contohnya*
-## 3.3. Pengisian Nilai Variabel
+## 3.2. Pengisian Nilai Variabel
 *Pada bagian ini jelaskanlah cara mmberikan nilai pada sebuah variabel yang sudah di deklarasikan*
-## 3.4. Inisialisasi Variabel
+## 3.3. Inisialisasi Variabel
 *Pada bagian ini jelaskanlah cara mendeklarasi dan mengisi nilai pada sebuah variabel pada instruksi yang sama*
 
 # 4. Konstanta dan Literal
