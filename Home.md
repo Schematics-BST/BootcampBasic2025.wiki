@@ -6,26 +6,28 @@
 1. Pengenalan Pemrograman
 2. Bahsa C dan C++
 3. Pengenalan Compiler
-4. Struktur Dasar C dan C++
+
+### Modul 1: Struktur Dasar C dan C++
+1. Struktur Umum
     1. Contoh Program: "Hello World"
     2. Struktur Program
     3. Komentar
-5. Keyword
-6. Variabel
+2. Keyword
+3. Variabel
     1. Pengenalan Variabel
     2. Identifier
     3. Deklarasi dan Definisi Variabel
     4. Inisialisasi Variabel
     5. Pengisian Nilai pada Variabel
-7. Konstanta dan Literal
+4. Konstanta dan Literal
     1. Bilangan Bulat
     2. Bilangan Real (Float)
     3. Karakter
     4. String
-8. Input dan Output
+5. Input dan Output
     1. Input
     2. Output
-9. Operator
+6. Operator
     1. Operator Assignment
     2. Operator Aritmatika
     3. Operator Relasional
