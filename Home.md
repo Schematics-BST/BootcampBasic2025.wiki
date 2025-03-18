@@ -36,7 +36,7 @@
     6. Operator Increment dan Decrement
     7. Operator Lain
 
-### Modul 1: Control FLow (Percabangan & Perulangan)
+### Modul 2: Control FLow (Percabangan & Perulangan)
 1. Percabangan 
     1. Percabangan If-Else
     2. Percabangan Switch-Case
@@ -46,7 +46,7 @@
     3. Perulangan For
     4. Perulangan Nested
 
-### Modul 2: Array, String, dan Fungsi
+### Modul 3: Array, String, dan Fungsi
 1. Array
     1. Pengertian Array
     2. Deklarasi Array
@@ -60,7 +60,7 @@
     3. Parameter dan Return Values
     4. Fungsi Rekursi
 
-### Modul 3: Pointer dan Struct
+### Modul 4: Pointer dan Struct
 1. Pointer
     1. Pengertian Pointer
     2. Variabel Pointer
