@@ -10,6 +10,6 @@
 *Pada bagian ini, pembaca akan diperkenalkan dengan bahasa pemrograman C dan C++ (buatlah overview bahasa C dan C++)*
 
 # 3. Pengenalan Compiler
-*Pada bagian ini, pembaca akan diperkenalkan dengan compiler pemrograman*
+*Pada bagian ini, pembaca akan diperkenalkan dengan konsep compiler pemrograman*
 
 
