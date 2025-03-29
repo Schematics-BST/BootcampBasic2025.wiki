@@ -4,7 +4,7 @@
 
 ### Modul 0: Pengenalan
 1. Pengenalan Pemrograman
-2. Bahsa C dan C++
+2. Bahasa C
 3. Pengenalan Compiler
 
 ### Modul 1: Struktur Dasar C
