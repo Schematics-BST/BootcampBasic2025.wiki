@@ -3,7 +3,8 @@
     1. Deklarasi Array
     2. Dimensi Array
 2. String
-    1. Operasi Dasar String
+    1. Deklarasi dan Inisialisasi string
+    2. Operasi Dasar String
 3. Fungsi
     1. Deklarasi Fungsi
     2. Parameter dan Return Values
@@ -35,9 +36,12 @@
 *(Jelaskan pengertian tentang array yang memiliki lebih dari 2 dimensi, serta berikan contoh penggunaanya)*
 
 # 2. String
-*pada bagian ini, tuliskan definisi dari string, serta jelaskan bagaimana cara mengimplementasikan string.berikan juga contoh deklarasi dan inisialisasi string*
+*pada bagian ini, jelaskanlah lagi pengertian tentang string dan konsep string dalam pemrograman*
 
-## 2.1. Operasi Dasar String
+## 2.1. Deklarasi dan Inisialisasi string
+*pada bagian ini, jelaskan dan berikan contoh deklarasi dan inisialisasi string*
+
+## 2.2. Operasi Dasar String
 
 *pada bagian ini, tuliskan macam-macam operasi dasar yang dapat dilakukan dengan string*
 
