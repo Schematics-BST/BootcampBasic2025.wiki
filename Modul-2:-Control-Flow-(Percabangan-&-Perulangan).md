@@ -1,6 +1,6 @@
 ## Daftar Isi
 1. Percabangan
-    1. Percabangan If-Else
+    1. Percabangan If dan If-Else
     2. Percabangan Switch-Case
 
 2. Perulangan
