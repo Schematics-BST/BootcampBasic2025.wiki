@@ -1,17 +1,12 @@
 # Daftar Isi
 1. Pointer
-    1. Pengertian Pointer
-    2. Variabel Pointer
-    3. Pointer Array dan Fungsi
+    1. Variabel Pointer
+    2. Pointer Array dan Fungsi
 2. Struct
-    1. Pengertian Struct
-    2. Deklarasi dan Variabel
-    3. Array of Struct
+    1. Deklarasi dan Variabel
+    2. Array of Struct
 
 # 1. Pointer
-
-## 1.1. Pengertian Pointer
-
 *pada bagian ini, tuliskan pengertian pointer secara umum.*
 
 *hal-hal yang harus disajikan dalam bagian ini adalah:*
@@ -24,7 +19,7 @@
 
 *(Jelaskan definisi pointer sebagai variabel yang dapat menyimpan alamat memori, dan sertakan contoh penggunaannya)*
 
-## 1.2. Variabel Pointer
+## 1.1. Variabel Pointer
 
 *pada bagian ini, tuliskan penjelasan tentang variable pointer*
 
@@ -46,7 +41,7 @@
 
 *(Jelaskan pengertian dan kegunaan double pointer, berikan juga contoh penggunaannya)*
 
-## 1.3. Pointer Array dan Fungsi
+## 1.2. Pointer Array dan Fungsi
 
 *pada bagian ini, tuliskan penjelasan tentang bagaimana pointer dapat digunakan untuk memanipulasi array, serta penjelasan tentang bagaimana pointer dapat digunakan dalam fungsi.*
 
@@ -61,9 +56,6 @@
 *(Jelaskan bagaimana cara mengirim variabel ke dalam fungsi dengan menggunakan pointer dan berikan contoh penggunaannya. Selain itu, jelaskan juga tentang "Pass by Value" dan "Pass by Reference".)*
 
 # 2. Struct
-
-## 2.1. Pengertian Struct
-
 *pada bagian ini, tuliskan pengertian tentang struct secara umum*
 
 *hal-hal yang harus disajikan dalam bagian ini adalah:*
@@ -72,7 +64,7 @@
 
 *(Jelaskan definisi tentang struct dan sertakan contoh deklarasi struct dan penggunaannya. Selain itu, jelaskan juga apa yang membedakan struct dengan array dan pointer)*
 
-## 2.2. Deklarasi dan Variabel Struct
+## 2.1. Deklarasi dan Variabel Struct
 
 *pada bagian ini, tuliskan penjelasan mendalam tentang deklarasi struct dan bagaimana menggunakannya dalam program yang akan dibuat*
 
@@ -86,7 +78,7 @@
 
 *(Jelaskan bagaimana cara mendeklarasikan variabel struct dan cara untuk mengakses anggotanya. Berikan juga contoh pembuatan struct yang sederhana)*
 
-## 2.3. Array of Struct
+## 2.2. Array of Struct
 
 *pada bagian ini, tuliskan penjelasan tentang bagaimana struct dapat digunakan dengan array untuk menyimpan data dengan tipe yang sama*
 
