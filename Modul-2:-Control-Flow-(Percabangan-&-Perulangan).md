@@ -11,15 +11,15 @@
     5. Break dan Continue
 
 # 1. Percabangan
-*Pada bagian ini, jelaskan apa itu percabangan*
-## 1.1. Percabangan If-Else
-*Pada bagian ini, jelasakan cara kerja percabangan if else dan berikan contoh penggunaannya (note: semua kombinasi if-else dijelaskan)*
+*Pada bagian ini, jelaskanlah konsep percabangan dalam pemrograman*
+## 1.1. Percabangan If dan If-Else
+*Bagian ini bisa dipecah menjadi dua, penjelasan percabangan if saja beserta contohnya dan penjelasan percabangan if-else beserta contohnya*
 
 ## 1.2. Switch-Case
 *Pada bagian ini, jelaskan cara kerja percabangan switch-case dan berikan contoh penggunaannya*
 
 # 2. Perulangan
-*Pada bagian ini, jelaskan apa itu perulangan*
+*Pada bagian ini, jelaskan konsep perulangan (looping)*
 
 ## 2.1 Perulangan While
 *Pada bagian ini, jelaskan cara kerja perulangan while dan berikan contoh penggunaannya*
@@ -34,5 +34,5 @@
 *Pada bagian ini, jelaskan cara kerja perulangan Nested dan berikan contoh penggunaannya*
 
 ## 2.5 Break dan Continue
-*Pada bagian ini, jelaskan apa itu break dan continue serta berikan contoh penggunaannya*
+*Pada bagian ini, jelaskan apa itu break dan continue serta berikan contoh penggunaannya pada sebuah perulangan*
 
