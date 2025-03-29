@@ -68,9 +68,9 @@
 # 6. Operator
 *Jelaskanlah apa itu Operator, pada semua subbab dibawah berikanlah penjelasan jenis operator dan berikanlah contoh*
 ## 6.1. Operator Assignment
-## 6.1. Operator Aritmatika
-## 6.1. Operator Relasional
-## 6.1. Operator Logika
-## 6.1. Operator Bitwise
-## 6.1. Operator Increment dan Decrement
-## 6.1. Operator Lain
+## 6.2. Operator Aritmatika
+## 6.3. Operator Relasional
+## 6.4. Operator Logika
+## 6.5. Operator Bitwise
+## 6.6. Operator Increment dan Decrement
+## 6.7. Operator Lain
