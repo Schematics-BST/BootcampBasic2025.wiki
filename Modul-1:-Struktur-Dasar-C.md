@@ -40,12 +40,12 @@
 # 2. Keyword
 *Pada bagian ini jelaskan kata kata khusus yang sudah dipesan/reserved pada bahasa pemrograman seperti continue, char, case, break dan lain lain*
 
-# 3. Variabel dan Identifier
-*Pada bagian ini jelaskanlah apa itu variabel ke peserta*
+# 3. Identifier dan Variabel
+*Pada bagian ini jelaskanlah apa itu identifier dan variabel ke peserta*
 ## 3.1. Deklarasi dan definisi Variabel
 *Pada bagian ini jelaskanlah cara mendefinisikan dan medeklarasikan variabel beserta contohnya*
 ## 3.2. Pengisian Nilai Variabel
-*Pada bagian ini jelaskanlah cara mmberikan nilai pada sebuah variabel yang sudah di deklarasikan*
+*Pada bagian ini jelaskanlah cara memberikan nilai pada sebuah variabel yang sudah di deklarasikan*
 ## 3.3. Inisialisasi Variabel
 *Pada bagian ini jelaskanlah cara mendeklarasi dan mengisi nilai pada sebuah variabel pada instruksi yang sama*
 
@@ -55,7 +55,9 @@
 *Pada bagian ini jelaskan cara menuliskan literal bilangan bulat seperti desimal, oktal dan heksadesimal. jelaskan juga cara menuliskan bilangan real (float)*
 ## 4.2. Karakter
 *Pada bagian ini jelaskanlah cara menuliskan literal karakter pada bahasa C dan jelaskanlah karakter karakter khusus pada bahasa C seperti \n, \b dan lain lain*
-## 4.3. Mendefinisikan Variabel Konstanta
+## 4.3 String
+*Pada bagian ini jelaskanlah string secara singkat dan berikanlah contoh sederhana implementasinya (contoh: string "hello world' pada printf("hello world")* 
+## 4.4. Mendefinisikan Variabel Konstanta
 *Jelaskanlah cara mendefinisikan Variabel konstanta baik menggunakan const maupun menggunakan #define*
 
 # 5. Input dan Output Dasar
@@ -67,10 +69,17 @@
 
 # 6. Operator
 *Jelaskanlah apa itu Operator, pada semua subbab dibawah berikanlah penjelasan jenis operator dan berikanlah contoh*
-## 6.1. Operator Assignment
-## 6.2. Operator Aritmatika
+## 6.1. Operator Aritmatika
+*Jelaskanlah apa saja yang termasuk operator Aritmatika dan berikan satu program penggunaan semua operator aritmatika sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+## 6.2. Operator Assignment
+*Jelaskanlah apa saja yang termasuk operator Assignment dan berikan satu program penggunaan semua operator Assignment sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.3. Operator Relasional
+*Jelaskanlah apa saja yang termasuk operator Relasional dan berikan satu program penggunaan semua operator Relasional sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.4. Operator Logika
+*Jelaskanlah apa saja yang termasuk operator Logika dan berikan satu program penggunaan semua operator Logika sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.5. Operator Bitwise
+*Jelaskanlah apa saja yang termasuk operator Bitwise dan berikan satu program penggunaan semua operator Bitwise sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.6. Operator Increment dan Decrement
-## 6.7. Operator Lain
+*Jelaskanlah apa saja yang termasuk operator Increment-Decrement dan berikan satu program penggunaan semua operator Increment-Decrement sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+## 6.7. Operator Kondisional
+*Jelaskanlah terkait penggunaan Operator Kondisional dan berikan satu program penggunaan operator kondisional sebagai contoh*
