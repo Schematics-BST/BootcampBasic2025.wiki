@@ -13,16 +13,13 @@
     4. Fungsi Rekursi
 
 # 1. Array
-
-## 1.1. Pengertian Array
-
 *pada bagian ini, tuliskan pengertian dan konsep dasar dari array*
 
-## 1.2. Deklarasi Array
+## 1.1. Deklarasi Array
 
 *pada bagian ini, tuliskan penjelasan tentang bagaimana cara mendeklarasikan dan menginisialisasi array. Berikan juga contoh bagaimana mengakses array dengan indeks dan cara mengubah value dari elemen pada array*
 
-## 1.3. Dimensi Array
+## 1.2. Dimensi Array
 
 *pada bagian ini, tuliskan penjelasan tentang dimensi-dimensi yang dimiliki array*
 
