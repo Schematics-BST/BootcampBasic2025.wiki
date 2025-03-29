@@ -5,27 +5,25 @@
     2. Struktur Program
     3. Komentar
 2. Keyword
-3. Variabel
+3. Identifier dan Variabel
     1. Deklarasi dan Definisi Variabel
     2. Pengisian Nilai pada Variabel
     3. Inisialisasi Variabel 
 4. Konstanta dan Literal
-    1. Bilangan Bulat
-    2. Bilang Real (Float)
-    3. Karakter
+    1. Bilangan Bulat dan Bilangan Real (Float)
+    2. Karakter
+    2. String
     4. Mendefinisikan Variabel Konstan
 5. Input dan Output
     1. Input
     2. Output
 6. Operator
-    1. Operator Assignment
-    2. Operator Aritmatika
+    1. Operator Aritmatika
+    2. Operator Assignment
     3. Operator Relasional
     4. Operator Logika
     5. Operator Bitwise
     6. Operator Increment dan Decrement
-    7. Operator Lain
-
 
 # 1. Struktur Umum
 ## 1.1. Contoh Program : "Hello World"
