@@ -59,7 +59,7 @@
 *Jelaskanlah cara mendefinisikan Variabel konstanta baik menggunakan const maupun menggunakan #define*
 
 # 5. Input dan Output Dasar
-*Jelaskanlah apa itu Input dan Output*
+*Jelaskanlah apa itu Input dan Output dalam pemrograman C*
 ## 5.1. Input
 *Jelaskanlah Input menggunakan scanf() dan berikanlah contoh program menggunakan scanf()*
 ## 5.2. Output
