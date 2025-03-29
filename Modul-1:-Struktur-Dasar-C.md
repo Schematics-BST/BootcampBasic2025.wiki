@@ -81,5 +81,3 @@
 *Jelaskanlah apa saja yang termasuk operator Bitwise dan berikan satu program penggunaan semua operator Bitwise sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.6. Operator Increment dan Decrement
 *Jelaskanlah apa saja yang termasuk operator Increment-Decrement dan berikan satu program penggunaan semua operator Increment-Decrement sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
-## 6.7. Operator Kondisional
-*Jelaskanlah terkait penggunaan Operator Kondisional dan berikan satu program penggunaan operator kondisional sebagai contoh*
