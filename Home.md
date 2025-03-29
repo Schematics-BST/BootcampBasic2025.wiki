@@ -34,14 +34,16 @@
     6. Operator Increment dan Decrement
 
 ### Modul 2: Control FLow (Percabangan & Perulangan)
-1. Percabangan 
-    1. Percabangan If-Else
+1. Percabangan
+    1. Percabangan If dan If-Else
     2. Percabangan Switch-Case
+
 2. Perulangan
     1. Perulangan While
     2. Perulangan Do-While
     3. Perulangan For
-    4. Perulangan Nested
+    4. Perulangan Nested (Bersarang)
+    5. Break dan Continue
 
 ### Modul 3: Array, String, dan Fungsi
 1. Array
