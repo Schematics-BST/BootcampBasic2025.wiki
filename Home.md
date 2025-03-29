@@ -46,27 +46,23 @@
 
 ### Modul 3: Array, String, dan Fungsi
 1. Array
-    1. Pengertian Array
-    2. Deklarasi Array
-    3. Dimensi Array
+    1. Deklarasi Array
+    2. Dimensi Array
 2. String
-    1. Pengertian String
+    1. Deklarasi dan Inisialisasi string
     2. Operasi Dasar String
 3. Fungsi
-    1. Pengertian Fungsi
-    2. Deklarasi Fungsi
-    3. Parameter dan Return Values
-    4. Fungsi Rekursi
+    1. Deklarasi Fungsi
+    2. Parameter dan Return Values
+    3. Fungsi Rekursi
 
 ### Modul 4: Pointer dan Struct
 1. Pointer
-    1. Pengertian Pointer
-    2. Variabel Pointer
-    3. Pointer Array dan Fungsi
+    1. Variabel Pointer
+    2. Pointer Array dan Fungsi
 2. Struct
-    1. Pengertian Struct
-    2. Deklarasi dan Variable
-    3. Array of Struct
+    1. Deklarasi dan Variabel
+    2. Array of Struct
 
 ### Modul X: Instalasi C/C++
 1. Pengenalan MinGW
