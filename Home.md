@@ -7,7 +7,7 @@
 2. Bahsa C dan C++
 3. Pengenalan Compiler
 
-### Modul 1: Struktur Dasar C dan C++
+### Modul 1: Struktur Dasar C
 1. Struktur Umum
     1. Contoh Program : "Hello World"
     2. Struktur Program
@@ -64,7 +64,7 @@
     1. Deklarasi dan Variabel
     2. Array of Struct
 
-### Modul X: Instalasi C/C++
+### Modul X: Instalasi C
 1. Pengenalan MinGW
 2. Instalasi MinGW
-3. IDE untuk C/C++
+3. IDE untuk C
