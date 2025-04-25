@@ -3,7 +3,7 @@
 # Daftar Isi
 
 
-## Modul 0: Pengenalan
+# Modul 0: Pengenalan
 
 ## Pengenalan Pemrograman
 Pemrograman adalah proses untuk membuat program komputer yang dapat dieksekusi untuk menyelesaikan tugas tertentu. Proses ini menggabungkan logika dan kreativitas untuk menyusun instruksi agar komputer bisa memahami dan menjalankan perintah dari programmer.
@@ -80,11 +80,11 @@ Dengan menggunakan IDE, proses kompilasi dan pengujian kode menjadi lebih efisie
     2. Parameter dan Return Values
     3. Fungsi Rekursi
 
-### Modul 4: Pointer dan Struct
+# Modul 4: Pointer dan Struct
 
 ## Pointer
 
-### Pengertian Pointer  
+## Pengertian Pointer  
 Pointer adalah variabel khusus yang menyimpan alamat memori dari variabel lain. Dalam bahasa C, pointer memungkinkan pengembang untuk mengakses dan memanipulasi data secara tidak langsung melalui alamat memori.
 
 ```c
@@ -94,7 +94,7 @@ int *penunjuk = &angka;
 
 Pada contoh di atas, variabel `penunjuk` adalah pointer yang menyimpan alamat memori dari variabel `angka`.
 
-### Deklarasi Variabel Pointer  
+## Deklarasi Variabel Pointer  
 Pointer dideklarasikan dengan menggunakan tanda `*` setelah tipe data:
 
 ```c
@@ -102,7 +102,7 @@ int *ptr;      // pointer ke integer
 float *fptr;   // pointer ke float
 ```
 
-### Mengakses Nilai Melalui Pointer  
+## Mengakses Nilai Melalui Pointer  
 Untuk mengakses nilai yang disimpan di alamat memori, digunakan operator dereference `*`:
 
 ```c
@@ -141,7 +141,7 @@ int main() {
 
 ## Struct
 
-### Deklarasi Struct  
+## Deklarasi Struct  
 Struct adalah tipe data bentukan yang memungkinkan pengelompokan beberapa variabel dengan tipe berbeda ke dalam satu kesatuan.
 
 ```c
@@ -152,14 +152,14 @@ struct Mahasiswa {
 };
 ```
 
-### Deklarasi Variabel Struct  
+## Deklarasi Variabel Struct  
 Setelah struct didefinisikan, variabel struct dapat dibuat sebagai berikut:
 
 ```c
 struct Mahasiswa mhs1;
 ```
 
-### Akses Anggota Struct  
+## Akses Anggota Struct  
 Anggota struct dapat diakses menggunakan operator titik (`.`) untuk variabel biasa, atau operator panah (`->`) untuk pointer ke struct.
 
 ```c
