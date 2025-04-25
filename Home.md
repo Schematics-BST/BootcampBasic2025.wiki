@@ -92,10 +92,10 @@ int angka = 10;
 int *penunjuk = &angka;
 ```
 
-Pada contoh di atas, variabel `penunjuk` adalah pointer yang menyimpan alamat memori dari variabel `angka`.
+Pada contoh di atas, variabel penunjuk adalah pointer yang menyimpan alamat memori dari variabel angka.
 
 ## Deklarasi Variabel Pointer  
-Pointer dideklarasikan dengan menggunakan tanda `*` setelah tipe data:
+Pointer dideklarasikan dengan menggunakan tanda * setelah tipe data:
 
 ```c
 int *ptr;      // pointer ke integer
@@ -103,7 +103,7 @@ float *fptr;   // pointer ke float
 ```
 
 ## Mengakses Nilai Melalui Pointer  
-Untuk mengakses nilai yang disimpan di alamat memori, digunakan operator dereference `*`:
+Untuk mengakses nilai yang disimpan di alamat memori, digunakan operator dereference *:
 
 ```c
 int angka = 20;
@@ -160,7 +160,7 @@ struct Mahasiswa mhs1;
 ```
 
 ## Akses Anggota Struct  
-Anggota struct dapat diakses menggunakan operator titik (`.`) untuk variabel biasa, atau operator panah (`->`) untuk pointer ke struct.
+Anggota struct dapat diakses menggunakan operator titik (.) untuk variabel biasa, atau operator panah (->) untuk pointer ke struct.
 
 ```c
 strcpy(mhs1.nama, "Andi");
