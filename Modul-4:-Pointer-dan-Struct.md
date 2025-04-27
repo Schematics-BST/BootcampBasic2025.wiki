@@ -313,6 +313,11 @@ int main() {
 }
 ```
 
+**Penjelasan : **
+- **Array di dalam struct** memudahkan kita mengelola data yang berkaitan langsung dengan satu entitas.
+- `mhs1.nilai[0]`, `mhs1.nilai[1]`, dan `mhs1.nilai[2]` masing-masing menyimpan nilai ujian pertama, kedua, dan ketiga untuk `mhs1`.
+
+
 
 
 ***B. Penggunaan Struct dalam Array***
@@ -347,6 +352,13 @@ int main() {
     return 0;
 }
 ```
+
+**Penjelasan :**
+- `daftar_mhs` adalah array dari struct `Mahasiswa` berisi tiga mahasiswa.
+- Kita bisa mengakses setiap elemen array menggunakan indeks (`[i]`) dan mengakses anggota struct dengan operator titik (`.`).
+- `daftar_mhs[i].nama` mengakses nama mahasiswa ke-i, dan seterusnya.
+
+
 
 
 
