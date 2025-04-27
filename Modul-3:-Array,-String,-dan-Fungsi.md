@@ -17,6 +17,26 @@ Array merupakan jenis struktur data yang menampung elemen bertipe data sama seca
 ## 1.1. Deklarasi Array
 
 *pada bagian ini, tuliskan penjelasan tentang bagaimana cara mendeklarasikan dan menginisialisasi array. Berikan juga contoh bagaimana mengakses array dengan indeks dan cara mengubah value dari elemen pada array*
+Array juga sama seperti variabel, perlu dideklarasikan terlebih dahulu sebelum bisa digunakan. Deklarasi array sama seperti variabel, hanya saja saat pendeklarasiannya perlu dituliskan ukurannya.
+```
+tipe_data identifier_array[size];
+```
+Kita juga bisa menginisialisasi elemen-elemen pada array setelah dideklarasikan. Sintaksnya adalah seperti berikut :
+```
+tipe_data identifier_array[size] = {elem1, elem2, elem3, ....}
+```
+Sebagai contoh nyata dalam pemrograman adalah sebagai berikut :
+```
+int main () 
+{
+
+  int a[10]; //Deklarasi Array
+  
+  int b[5] = {1, 2, 3, 4, 5}; //Inisialisasi Array
+
+  return 0;
+}
+```
 
 ## 1.2. Dimensi Array
 
