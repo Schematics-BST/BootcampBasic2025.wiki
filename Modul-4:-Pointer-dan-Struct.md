@@ -297,8 +297,8 @@ Contoh Sederhana :
 #include <stdio.h>
 
 struct Mahasiswa {
-    char nama[50];     // Array karakter untuk nama
-    int nilai[3];      // Array integer untuk menyimpan 3 nilai ujian
+    char nama[50];     
+    int nilai[3];      
 };
 
 int main() {
@@ -331,7 +331,6 @@ struct Mahasiswa {
 };
 
 int main() {
-    // Array of Struct
     struct Mahasiswa daftar_mhs[3] = {
         {"Budi", 20, 3.75},
         {"Siti", 21, 3.90},
