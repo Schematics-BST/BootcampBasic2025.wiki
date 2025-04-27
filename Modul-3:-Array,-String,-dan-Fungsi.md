@@ -41,7 +41,7 @@ int main()
 ### C. Mengakses dan Mengubah VALUE dari Elemen dalam Array
 Seperti yang telah disebutkan sebelumnya, array disimpan secara berurutan dalam blok memori. Pengaksesan elemen array dapat dilakukan dengan menuliskan pengenal array yang dikombinasikan dengan operator subskrip [] yang berisi indeks elemen yang akan diakses.
 
-![This is an alt text.](https://media.geeksforgeeks.org/wp-content/uploads/20230302091959/Arrays-in-C.png "Array Index")
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20230302091959/Arrays-in-C.png" width=60% height=60%>
 
 Array menggunakan pengindeksan berbasis nol, yang berarti elemen pertama dalam array diberi alamat sebagai indeks ke-0 (bukan yang ke-1), dan elemen terakhir diberi alamat sebagai indeks ke-(N-1) (di mana N adalah panjang array). Elemen-elemen di dalam array dapat diperlakukan seperti variabel, kita dapat menetapkan nilai padanya, melakukan operasi aritmatika, dll.
 
@@ -202,7 +202,7 @@ int main() {
 ```
 Dibawah ini ilustrasi dari *Array Multidimensi*:
 
-![This is an alt text.](![This is an alt text.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggLO8r8xHopMf2-MTGRTinYtuqTviBPfDs5d8Hhq80ThVK-GLO0EDpjLAre2sHQhcUjeFH4F9e4rZpn6CYuk80PxR8C01p8c1PcRRtReIWV9Sz7cQhOLYlB3BLZmldUHwzXwbWJwhPzDeg/s400/22.png "2 Dimensi") "Mult Dimensi")
+<img src="https://polinema-programming.github.io/12/images/12-03.png" width=50% height=50%>
 
 Dibawah ini merupakan salah satu contoh penggunaannya dalam pemrograman :
 ```C
@@ -235,24 +235,227 @@ int main() {
 ```
 
 # 2. String
-*pada bagian ini, jelaskanlah lagi pengertian tentang string dan konsep string dalam pemrograman*
+Secara umum, string merupakan kumpulan dari satu atau lebih karakter (Array karakter). Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null ('\0'). Misalkan string "Dasar", pada bahasa C direpresentasikan sebagai kumpulan karakter 'D', 'a', 's', 'a', 'r', dan '\0'. 
 
 ## 2.1. Deklarasi dan Inisialisasi string
-*pada bagian ini, jelaskan dan berikan contoh deklarasi dan inisialisasi string*
+Pada bahasa C, string direpresentasikan oleh array bertipe char. Contoh pendeklarasian sekaligus inisialisasi string.
+```C
+#include <stdio.h>
+
+int main () 
+{  
+	char str[] = "Halo"; 
+	return 0;
+}
+```
+Contoh di atas akan mendeklarasikan string bernama str dengan kapasitas 5 karakter, di mana `str[0] = 'H'`, `str[1] = 'a'`, `str[2] = 'l'`, `str[3] = 'o'`, dan `str[4] = '\0'`. Perhatikan bagaimana str[4] sama dengan karakter '\0' (karakter null), meskipun dalam string literal str tidak ada karakter seperti itu. Dalam C, karakter null digunakan untuk menandai akhir string .
+
+Sedangkan untuk deklarasi saja tanpa inisialisasi kita harus menyertakan ukuran stringnya seperti berikut :
+```C
+#include <stdio.h>
+
+int main () {
+  char array[10];
+  
+  return 0;
+}
+```
+Contoh di atas akan mendeklarasikan sebuah string yang disebut array yang dapat berisi maksimal 10 karakter, diindeks 0 hingga 9, termasuk karakter null di akhir.
 
 ## 2.2. Operasi Dasar String
 
-*pada bagian ini, tuliskan macam-macam operasi dasar yang dapat dilakukan dengan string*
+Dalam pemrograman C, ada beberapa operasi dasar yang dapat dilakukan pada string, termasuk input, output, dan manipulasi. Operasi input menggunakan fungsi `scanf()` untuk membaca string dari pengguna atau file, sementara operasi output menggunakan fungsi `printf()` untuk menampilkan string ke layar. Untuk manipulasi string, terdapat fungsi-fungsi seperti `strcpy()`, `strcat()`, `strlen()`, `strcmp()`, dan fungsi-fungsi lainnya untuk menyalin, menggabungkan, menghitung panjang, membandingkan, dan mencari karakter atau substring dalam string. 
 
-*hal-hal yang harus disajikan dalam bagian ini adalah:*
+### A. Input dan Output
 
-***A. Input dan Output***
+Seperti variable pada umumnya string juga dapat menerima input dari user dan dapat dicetak. Untuk menerima input string dari user, kita dapat menggunakan `scanf` atau `gets`. Perintah `scanf` akan membaca inputan string dari user dan berhenti ketika ada whitespace ataupun interupsi dari pengguna. Sedangkan `gets` akan membaca satu baris kumpulan karakter hingga enter atau interupsi dari pengguna.
 
-*(Jelaskan bagaimana cara membaca input string, dan bagaimana cara menampilkan output string tersebut.)*
+Berikut adalah contoh penerimaan input dengan `scanf` serta menampilkan outputnya:
+```C
+#include <stdio.h>
 
-***B. Operasi dengan string.h***
+int main () {
+  
+	char arr[10];
+		scanf("%s", arr);
+		printf("%s\n", arr);
+	return 0;
 
-*(Jelaskan bagaimana cara menggunakan fungsi-fungsi bawaan C/C++ untuk memanipulasi string. Berikan beberapa contoh penggunaan dari fungsi-fungsi tersebut)*
+}
+```
+Berikut adalah contoh penerimaan input dengan `gets` serta menampilkan outputnya:
+```C
+#include <stdio.h>
+
+int main () {
+  
+	char arr[100];
+		gets(arr);
+		printf("%s\n", arr);
+        return 0;
+
+}
+```
+Selain itu perintah `gets` juga dapat digantikan dengan `scanf` dengan format seperti berikut:
+```C
+#include <stdio.h>
+
+int main(){
+    char arr[100];
+    scanf ("%[^\n]", arr);
+    printf("%s\n",arr);
+    return 0;
+}
+```
+
+
+
+### B. Operasi dengan `string.h`
+
+Dalam C, ada pustaka yang dibuat untuk mengakomodasi pengguna dalam pemrosesan string. Pustaka tersebut disimpan dalam berkas header <string.h>. Jadi, untuk mengakses pustaka tersebut, kita perlu menambahkan praprosesor:
+
+```
+#include <string.h>
+```
+
+Berikut ini adalah fungsi-fungsi yang ada di `string.h`, dikelompokkan menurut fungsinya dalam pemrosesan string (diambil dari [www.cplusplus.com](http://www.cplusplus.com/) ):
+
+* Penyalinan
+  * `memcpy`(Salin blok memori)
+  * `memmove`(Pindahkan blok memori)
+  * `strcpy`(Salin string)
+  * `strncpy`(Salin karakter dari string)
+* Rangkaian
+  * `strcat`(Menggabungkan string)
+  * `strncat`(Tambahkan karakter dari string)
+* Perbandingan
+  * `memcmp`(Bandingkan dua blok memori)
+  * `strcmp`(Bandingkan dua string)
+  * `strcoll`(Bandingkan dua string menggunakan lokal)
+  * `strncmp`(Bandingkan karakter dua string)
+  * `strxfrm`(Ubah string menggunakan lokal)
+* Mencari
+  * `memchr`(Temukan karakter di blok memori)
+  * `strchr`(Temukan kemunculan pertama karakter dalam string)
+  * `strcspn`(Dapatkan rentang hingga karakter dalam string)
+  * `strpbrk`(Temukan karakter dalam string)
+  * `strrchr`(Temukan kemunculan terakhir karakter dalam string)
+  * `strspn`(Dapatkan rentang set karakter dalam string)
+  * `strstr`(Temukan sub-string)
+  * `strtok`(Membagi string menjadi token)
+* Lainnya
+  * `memset`(Isi blok memori)
+  * `strerror`(Dapatkan penunjuk ke string pesan kesalahan)
+  * `strlen`(Dapatkan panjang string)
+
+Berikut beberapa fungsi dan penjelasannya.
+
+### `strcpy`
+```C
+char * strcpy ( char * destination, const char * source );
+```
+Fungsi `strcpy` ini digunakan untuk menyalin satu string ke string lain.
+
+Contoh penggunaan:
+```C
+#include <stdio.h>
+#include <string.h>
+
+int main () {
+  
+	char a[] = "Halo";
+	char b[10];
+	
+	// Copy string a to string b
+	strcpy(b, a);
+	
+	printf("%s\n", b);
+	
+	return 0;
+
+}
+```
+
+### `strcat`
+```C
+char * strcat ( char * destination, const char * source );
+```
+Fungsi `strcat` ini digunakan untuk menggabungkan string ke akhir string lainnya.
+
+Contoh penggunaan:
+
+```C
+#include <stdio.h>
+#include <string.h>
+
+int main () {
+  
+	char a[] = "Halo";
+	char b[] = " Kawan";
+	char c[20];
+	
+	// Copy string a ke string b
+	strcpy(c, a);
+	
+	// Tempelkan string b ke akhir string c
+	strcat(c, b);
+	
+	printf("%s\n", c);
+	
+	return 0;
+
+}
+```
+### `strcmp`
+```C
+int strcmp ( const char * str1, const char * str2 );
+```
+Fungsi `strcmp` ini digunakan untuk membandingkan string dengan string lainnya. Nilai yang dikembalikan oleh fungsi ini bisa berupa nilai negatif, 0, atau positif. Jika fungsi ini mengembalikan nilai negatif , maka `str1` memiliki urutan leksikografis yang lebih rendah daripada `str2` . Jika mengembalikan nilai positif , maka `str1` memiliki urutan leksikografis yang lebih besar. Jika mengembalikan 0 , maka `str1` sama dengan `str2`.
+
+Contoh penggunaan:
+```C
+#include <stdio.h>
+#include <string.h>
+
+int main () {
+  
+    char a[] = "Halo";
+	char b[] = "Hai";
+	char c[] = "Halo";
+	
+	if(strcmp(a, b) == 0) printf("String a is the same as b\n");
+	else printf("String a is not the same as b\n");
+	
+	if(strcmp(a, c) == 0) printf("String a is the same as c\n");
+	else printf("String a is not the same as c\n");
+	
+	return 0;
+
+}
+```
+
+### `strlen`
+```C
+size_t strlen ( const char * str );
+```
+Fungsi `strlen` ini digunakan untuk mendapatkan panjang suatu string.
+
+Contoh penggunaan:
+```C
+#include <stdio.h>
+#include <string.h>
+
+int main () {
+  
+	char a[] = "Halo";
+	
+	printf("The length of string a is %d\n", strlen(a));
+	
+	return 0;
+
+}
+```
+
 
 # 3. Fungsi
 *pada bagian ini, tuliskan penjelasan konsep fungsi serta keunggulan dari menggunakan fungsi*
