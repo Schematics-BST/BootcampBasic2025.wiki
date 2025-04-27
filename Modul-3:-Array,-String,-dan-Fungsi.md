@@ -17,24 +17,84 @@ Array merupakan jenis struktur data yang menampung elemen bertipe data sama seca
 ## 1.1. Deklarasi Array
 
 *pada bagian ini, tuliskan penjelasan tentang bagaimana cara mendeklarasikan dan menginisialisasi array. Berikan juga contoh bagaimana mengakses array dengan indeks dan cara mengubah value dari elemen pada array*
+### A. Deklarasi Array
 Array juga sama seperti variabel, perlu dideklarasikan terlebih dahulu sebelum bisa digunakan. Deklarasi array sama seperti variabel, hanya saja saat pendeklarasiannya perlu dituliskan ukurannya.
 ```
 tipe_data identifier_array[size];
 ```
+### B. Inisialisasi Array
 Kita juga bisa menginisialisasi elemen-elemen pada array setelah dideklarasikan. Sintaksnya adalah seperti berikut :
 ```
 tipe_data identifier_array[size] = {elem1, elem2, elem3, ....}
 ```
 Sebagai contoh nyata dalam pemrograman adalah sebagai berikut :
 ```
+int main()
+{
+    int a[10]; // Deklarasi Array
+
+    int b[5] = {1, 2, 3, 4, 5}; // Inisialisasi Array
+
+    return 0;
+}
+```
+### C. Mengakses dan Mengubah VALUE dari Elemen dalam Array
+Seperti yang telah disebutkan sebelumnya, array disimpan secara berurutan dalam blok memori. Pengaksesan elemen array dapat dilakukan dengan menuliskan pengenal array yang dikombinasikan dengan operator subskrip [] yang berisi indeks elemen yang akan diakses.
+
+![This is an alt text.](https://media.geeksforgeeks.org/wp-content/uploads/20230302091959/Arrays-in-C.png "Array Index")
+
+Array menggunakan pengindeksan berbasis nol, yang berarti elemen pertama dalam array diberi alamat sebagai indeks ke-0 (bukan yang ke-1), dan elemen terakhir diberi alamat sebagai indeks ke-(N-1) (di mana N adalah panjang array). Elemen-elemen di dalam array dapat diperlakukan seperti variabel, kita dapat menetapkan nilai padanya, melakukan operasi aritmatika, dll.
+
+Contoh:
+```
 int main () 
 {
-
-  int a[10]; //Deklarasi Array
+  int a[10]; // Array declaration
   
-  int b[5] = {1, 2, 3, 4, 5}; //Inisialisasi Array
-
+  int b[5] = {1, 2, 3, 4, 5}; // Array initialization
+  
+  a[0] = 50; // Akses Elemen Array di Index 0 yaitu 1 dan menggantinya dengan 50
+  a[1] = 20; // Akses Elemen Array di Index 1 yaitu 2 dan menggantinya dengan 20
+  
+  printf("%d %d\n", a[0], a[1]); // Cetak Elemen Array di Index 0 dan 1
+  
   return 0;
+}
+```
+Mengapa kita memerlukan array? Misalkan kita perlu memasukkan 1000 data, kita tidak perlu mendeklarasikan 1000 variabel yang berbeda (a1 hingga a1000). Sebagai gantinya, kita dapat mendeklarasikan 1 pengidentifikasi array dengan kapasitas 1000.
+
+Contoh program tanpa array:
+```
+int main () {
+
+  int a, b, c, d, e; // Declaration of 5 integer variables
+  
+  scanf("%d %d %d %d %d", &a, &b, &c, &d, &e);
+  
+  printf("First %d\n", a);
+  printf("Second %d\n", b);
+  printf("Third %d\n", c);
+  printf("Fourth %d\n", d);
+  printf("Fifth %d\n", e);
+  return 0;
+
+}
+```
+Bayangkan kita tidak hanya memasukkan 5 data, melainkan 1000 data, bagaimana kita mendeklarasikan semuanya dalam variabel dan kemudian mencetaknya? Maka dari itulah array digunakan. Dan caranya adalah sebagai berikut :
+```
+int main () 
+{
+	int a[5], i; 
+	for(i = 0; i < 5; i++) {
+		scanf("%d", &a[i]); //Input array
+	}
+
+	for(i = 0; i < 5; i++) {
+		prinf("Number-%d is %d\n", i+1, a[i]; // Output array
+	}
+
+	return 0;
+
 }
 ```
 
