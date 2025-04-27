@@ -215,28 +215,139 @@ Perbedaan Struct dengan Array dan Pointer:
 
 ## 2.1. Deklarasi dan Variabel Struct
 
-*pada bagian ini, tuliskan penjelasan mendalam tentang deklarasi struct dan bagaimana menggunakannya dalam program yang akan dibuat*
+*Struct dalam bahasa C adalah tipe data yang memungkinkan kita untuk mengelompokkan beberapa variabel berbeda menjadi satu kesatuan. Ini sangat berguna ketika kita ingin menyimpan data yang memiliki hubungan logis satu sama lain, tetapi memiliki tipe yang berbeda.*
 
 *hal-hal yang harus disajikan dalam bagian ini adalah:*
 
 ***A. Deklarasi Struct***
 
-*(Jelaskan bagaimana cara mendeklarasikan struct dan berikan contohnya)*
+*Deklarasi sebuah **struct** dilakukan dengan menggunakan kata kunci `struct`, diikuti dengan nama struct dan daftar anggotanya yang dapat memiliki tipe data berbeda.*
+
+Berikut adalah cara untuk mendeklarasikan sebuah struct dalam bahasa C:
+
+```c
+struct NamaStruct {
+    TipeData1 namaAnggota1;
+    TipeData2 namaAnggota2;
+    // ...
+};
 
 ***B. Variabel Struct***
 
-*(Jelaskan bagaimana cara mendeklarasikan variabel struct dan cara untuk mengakses anggotanya. Berikan juga contoh pembuatan struct yang sederhana)*
+Setelah mendeklarasikan sebuah struct, kita dapat membuat variabel dari struct tersebut dan mengakses anggotanya menggunakan operator titik (`.`).
+
+### Cara Mendeklarasikan Variabel Struct
+
+Deklarasi variabel struct mirip dengan deklarasi variabel biasa, tetapi setelah tipe struct, kita menambahkan nama variabelnya.
+
+Contoh deklarasi variabel struct:
+
+```c
+struct Mahasiswa mhs1, mhs2;
+```
+
+### Mengakses Anggota Struct
+
+Setelah mendeklarasikan variabel struct, kita dapat mengakses anggota struct menggunakan operator titik (`.`).
+
+Contoh penggunaan:
+
+```c
+#include <stdio.h>
+
+struct Mahasiswa {
+    char nama[50];
+    int umur;
+    float ipk;
+};
+
+int main() {
+    struct Mahasiswa mhs1;
+    
+    // Mengisi nilai anggota struct
+    mhs1.umur = 20;
+    mhs1.ipk = 3.75;
+    
+    // Menampilkan anggota struct
+    printf("Umur: %d, IPK: %.2f\n", mhs1.umur, mhs1.ipk);
+    
+    return 0;
+}
+```
+
+**Penjelasan:**
+- `mhs1.umur` dan `mhs1.ipk` digunakan untuk mengakses anggota struct `umur` dan `ipk` dari variabel `mhs1`.
+
 
 ## 2.2. Array of Struct
 
-*pada bagian ini, tuliskan penjelasan tentang bagaimana struct dapat digunakan dengan array untuk menyimpan data dengan tipe yang sama*
+*Pada bagian ini, kita akan membahas bagaimana penggunaan struct dan array dapat digabungkan untuk menyimpan banyak data dengan tipe yang sama secara lebih terorganisir.*
 
 *hal-hal yang harus disajikan dalam bagian ini adalah:*
 
 ***A. Penggunaan Array dalam Struct***
 
-*(Jelaskan bagaimana cara mendeklarasikan array sebagai bagian dalam struct. Berikan juga contoh penggunaan array di dalam struct secara sederhana)*
+*Array bisa dideklarasikan sebagai anggota dari struct. Ini berguna ketika kita ingin satu entitas struct memiliki kumpulan data yang berbentuk array, misalnya array karakter untuk nama, array nilai, dan sebagainya.*
+### Cara Deklarasi
+Kita cukup mendeklarasikan array di dalam definisi struct seperti biasa.
+
+Contoh Sederhana : 
+
+```c
+#include <stdio.h>
+
+struct Mahasiswa {
+    char nama[50];     // Array karakter untuk nama
+    int nilai[3];      // Array integer untuk menyimpan 3 nilai ujian
+};
+
+int main() {
+    struct Mahasiswa mhs1 = {"Budi", {80, 85, 90}};
+
+    printf("Nama: %s\n", mhs1.nama);
+    printf("Nilai Ujian 1: %d\n", mhs1.nilai[0]);
+    printf("Nilai Ujian 2: %d\n", mhs1.nilai[1]);
+    printf("Nilai Ujian 3: %d\n", mhs1.nilai[2]);
+
+    return 0;
+}
+```
+
+
 
 ***B. Penggunaan Struct dalam Array***
 
-*(Jelaskan bagaimana cara membuat array dari struct untuk menyimpan banyak data dengan tipe yang sama dan bagaimana cara menginisialisasi elemen dari Array of Struct. Berikan juga implementasi program sederhana dari penggunaan Array of Struct)*
+*Kita juga bisa membuat **array of struct**. Ini berguna untuk menyimpan banyak entitas struct dalam satu kumpulan data.*
+
+Contoh Sederhana : 
+
+```c
+#include <stdio.h>
+
+struct Mahasiswa {
+    char nama[50];
+    int umur;
+    float ipk;
+};
+
+int main() {
+    // Array of Struct
+    struct Mahasiswa daftar_mhs[3] = {
+        {"Budi", 20, 3.75},
+        {"Siti", 21, 3.90},
+        {"Andi", 19, 3.65}
+    };
+
+    for (int i = 0; i < 3; i++) {
+        printf("Mahasiswa ke-%d\n", i+1);
+        printf("Nama: %s\n", daftar_mhs[i].nama);
+        printf("Umur: %d\n", daftar_mhs[i].umur);
+        printf("IPK: %.2f\n\n", daftar_mhs[i].ipk);
+    }
+
+    return 0;
+}
+```
+
+
+
