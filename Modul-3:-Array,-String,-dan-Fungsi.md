@@ -11,7 +11,8 @@
     3. Fungsi Rekursi
 
 # 1. Array
-*pada bagian ini, tuliskan pengertian dan konsep dasar dari array*
+Array merupakan jenis struktur data yang menampung elemen bertipe data sama secara sekuensial dengan ukuran (kapasitas) yang tetap (fixed-size). Bayangkanlah sebuah array sebagai sekumpulan elemen sejenis yang disusun secara berurutan pada satu identifier (nama). Array dapat berdimensi satu dan dua. Array memiliki panjang yang harus ditentukan di awal ketika pembuatan array. Array memiliki cache locality yang baik, sehingga kinerja operasi array lebih cepat.
+
 
 ## 1.1. Deklarasi Array
 
