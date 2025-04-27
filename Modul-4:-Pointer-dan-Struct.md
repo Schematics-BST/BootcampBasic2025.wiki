@@ -91,3 +91,113 @@
 ***B. Penggunaan Struct dalam Array***
 
 *(Jelaskan bagaimana cara membuat array dari struct untuk menyimpan banyak data dengan tipe yang sama dan bagaimana cara menginisialisasi elemen dari Array of Struct. Berikan juga implementasi program sederhana dari penggunaan Array of Struct)*
+
+
+## Pointer
+
+## Pengertian Pointer  
+Pointer adalah variabel khusus yang menyimpan alamat memori dari variabel lain. Dalam bahasa C, pointer memungkinkan pengembang untuk mengakses dan memanipulasi data secara tidak langsung melalui alamat memori.
+
+```c
+int angka = 10;
+int *penunjuk = &angka;
+```
+
+Pada contoh di atas, variabel penunjuk adalah pointer yang menyimpan alamat memori dari variabel angka.
+
+## Deklarasi Variabel Pointer  
+Pointer dideklarasikan dengan menggunakan tanda * setelah tipe data:
+
+```c
+int *ptr;      // pointer ke integer
+float *fptr;   // pointer ke float
+```
+
+## Mengakses Nilai Melalui Pointer  
+Untuk mengakses nilai yang disimpan di alamat memori, digunakan operator dereference *:
+
+```c
+int angka = 20;
+int *ptr = &angka;
+
+printf("%d\n", *ptr);  // Output: 20
+```
+
+## Pointer dan Array
+
+Pointer sangat erat kaitannya dengan array. Nama array sebenarnya adalah pointer ke elemen pertamanya.
+
+```c
+int data[3] = {1, 2, 3};
+int *ptr = data;
+
+printf("%d\n", *(ptr + 1));  // Output: 2
+```
+
+## Pointer dan Fungsi
+
+Pointer juga dapat digunakan sebagai parameter dalam fungsi, memungkinkan perubahan nilai variabel di luar fungsi.
+
+```c
+void ubahNilai(int *x) {
+    *x = 50;
+}
+
+int main() {
+    int a = 10;
+    ubahNilai(&a);
+    printf("%d\n", a);  // Output: 50
+}
+```
+
+## Struct
+
+## Deklarasi Struct  
+Struct adalah tipe data bentukan yang memungkinkan pengelompokan beberapa variabel dengan tipe berbeda ke dalam satu kesatuan.
+
+```c
+struct Mahasiswa {
+    char nama[50];
+    int umur;
+    float ipk;
+};
+```
+
+## Deklarasi Variabel Struct  
+Setelah struct didefinisikan, variabel struct dapat dibuat sebagai berikut:
+
+```c
+struct Mahasiswa mhs1;
+```
+
+## Akses Anggota Struct  
+Anggota struct dapat diakses menggunakan operator titik (.) untuk variabel biasa, atau operator panah (->) untuk pointer ke struct.
+
+```c
+strcpy(mhs1.nama, "Andi");
+mhs1.umur = 20;
+mhs1.ipk = 3.75;
+```
+
+## Array dalam Struct
+
+Struct dapat menyimpan array sebagai salah satu anggotanya. Hal ini umum digunakan untuk menyimpan data seperti nama, alamat, dan lain-lain.
+
+```c
+struct Buku {
+    char judul[100];
+    int tahunTerbit;
+};
+```
+
+## Array of Struct
+
+Struct juga dapat dideklarasikan sebagai array. Pendekatan ini memungkinkan penyimpanan data yang seragam secara terstruktur.
+
+```c
+struct Mahasiswa daftar[3];
+
+strcpy(daftar[0].nama, "Budi");
+daftar[0].umur = 21;
+daftar[0].ipk = 3.4;
+```
