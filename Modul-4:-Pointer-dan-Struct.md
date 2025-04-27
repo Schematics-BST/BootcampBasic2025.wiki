@@ -126,14 +126,11 @@ Contoh penggunaan pointer untuk mengakses elemen pada array:
 
 int main() {
     int angka[] = {1, 2, 3, 4, 5};
-    int *ptr = angka;  // pointer menunjuk ke elemen pertama array
+    int *ptr = angka;  
 
-    printf("Alamat dari angka[0]: %p\n", ptr);  // Menampilkan alamat elemen pertama
-    printf("Isi dari angka[0]: %d\n", *ptr);    // Menampilkan isi elemen pertama
-    
-    // Mengakses elemen lain menggunakan pointer
-    printf("Isi dari angka[2]: %d\n", *(ptr + 2));  // Mengakses angka[2] menggunakan pointer
-
+    printf("Alamat dari angka[0]: %p\n", ptr);  
+    printf("Isi dari angka[0]: %d\n", *ptr);    
+    printf("Isi dari angka[2]: %d\n", *(ptr + 2));  
     return 0;
 }
 ```
@@ -163,16 +160,15 @@ Contoh penggunaan pointer dalam fungsi:
 #include <stdio.h>
 
 void tambahLima(int *ptr) {
-    *ptr = *ptr + 5;  // Mengubah nilai yang ada di alamat memori yang ditunjuk oleh ptr
-}
+    *ptr = *ptr + 5;  
 
 int main() {
     int angka = 10;
     printf("Sebelum: %d\n", angka);
     
-    tambahLima(&angka);  // Mengirimkan alamat memori dari angka
+    tambahLima(&angka);  
     
-    printf("Setelah: %d\n", angka);  // Nilai angka berubah karena pass by reference
+    printf("Setelah: %d\n", angka); 
 
     return 0;
 }
@@ -229,7 +225,6 @@ Berikut adalah cara untuk mendeklarasikan sebuah struct dalam bahasa C:
 struct NamaStruct {
     TipeData1 namaAnggota1;
     TipeData2 namaAnggota2;
-    // ...
 };
 
 ***B. Variabel Struct***
@@ -264,11 +259,10 @@ struct Mahasiswa {
 int main() {
     struct Mahasiswa mhs1;
     
-    // Mengisi nilai anggota struct
+   
     mhs1.umur = 20;
     mhs1.ipk = 3.75;
     
-    // Menampilkan anggota struct
     printf("Umur: %d, IPK: %.2f\n", mhs1.umur, mhs1.ipk);
     
     return 0;
