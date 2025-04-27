@@ -82,7 +82,7 @@ Komentar atau yang biasa disebut _comment_ merupakan bagian dari program yang **
 printf("Hello World\n");  
 ```  
 Digunakan apabila hanya satu baris (_line_) yang tidak dieksekusi. Komentar ini diawali dengan simbol `//`. Semua karakter pada satu baris di belakang `//` akan diabaikan.  
-* **Komentar Multi--Line**  
+* **Komentar Multi-Line**  
 ```c  
 /* 
 Ini adalah komentar multi-line
@@ -137,21 +137,74 @@ Aturan penamaannya :
 * Bersifat _case-sensitive_. Misal, `variable` berbeda dengan `VariaBle`.  
 
 ### B. Variabel  
+![Ilustrasi Variabel](https://drive.google.com/uc?export=view&id=1GwEPnUCkPedzBAEkxTtyznLzxGTfvuBE)
 
-*Pada bagian ini jelaskanlah apa itu identifier dan variabel ke peserta*
-## 3.1. Deklarasi dan definisi Variabel
-*Pada bagian ini jelaskanlah cara mendefinisikan dan medeklarasikan variabel beserta contohnya*
-## 3.2. Pengisian Nilai Variabel
-*Pada bagian ini jelaskanlah cara memberikan nilai pada sebuah variabel yang sudah di deklarasikan*
-## 3.3. Inisialisasi Variabel
-*Pada bagian ini jelaskanlah cara mendeklarasi dan mengisi nilai pada sebuah variabel pada instruksi yang sama*
+**Variabel** adalah suatu tempat yang digunakan untuk menampung data atau nilai pada memori yang memiliki nilai yang dapat berubah-ubah selama program berjalan. Variabel menyimpan data/nilai dengan tipe data tertentu.  
+
+## 3.1. Deklarasi dan Definisi Variabel  
+Variabel sebelum dipakai harus dideklarasikan dan didefiniskan sebagai identitas untuk bisa dikenal. Perbedaan deklarasi dan definisi terletak pada penyimpana memorinya. Deklarasi akan memberi tahu compiler bahwa ada variabel dengan nama dan tipe data tertentu tetapi belum menyediakan memori untuk variabel tersebut (biasanya variabel tersebut ada di tempat lain). Sedangkan, definisi akan mengalokasikan memori saat variabel dinyatakan. Berikut sintaks untuk definisi :  
+```  
+<tipe_data> <identifier>  
+```  
+Misalnya, potongan kode ini mendeklarasikan variabel `x` yang bertipe data `int`. 
+```
+int x;
+```  
+Jika ingin mendeklarasikan lebih dari satu variabel dengan tipe data yang sama, gunakan operator (`,`).  
+```
+<tipe_data> <variabel1>, <variabel2>, ... dst;
+```
+Misal :  
+```
+int x, y, z;
+```  
+
+## 3.2. Pengisian Nilai Variabel  
+Setelah dideklarasikan, variabel baru bisa diisi oleh sebuah nilai (_value_) dengan menggunakan operator _assignment_ (`=`).  
+```
+identifier_variabel = <nilai yang bersesuaian>
+```  
+Contoh :  
+```
+int x, y;
+x = -5;
+y = 10;
+```  
+Dalam hal ini, variabel x dan y akan mempunyai nilai masing-masing `-5` dan `10`.  
+
+## 3.3. Inisialisasi Variabel  
+***Inisialisasi variabel*** adalah pendeklarasian dan pengisian nilai pada suatu variabel yang dilakukan dalam satu intruksi yang sama sekaligus. Inisialisasi berperan untuk memberikan nilai awal pada variabel tersebut.  
+```
+tipe_data identifier_variabel = <nilai yang bersesuaian>;
+```
+Contoh :  
+```
+int x = -5;
+```  
+Dalam hal ini, nilai `x` akan dideklarasikan sebagai `integer` dan nilai awalnya `-5`.  
 
 # 4. Konstanta dan Literal  
-*Pada bagian ini jelaskanlah konstanta dan literal secara singkat dan jelas, berikan contoh jenis literal yang ada di bahasa C*
-## 4.1. Bilangan Bulat dan Bilangan Real
-*Pada bagian ini jelaskan cara menuliskan literal bilangan bulat seperti desimal, oktal dan heksadesimal. jelaskan juga cara menuliskan bilangan real (float)*
-## 4.2. Karakter  
+**Konstanta** berarti suatu nilai yang tetap, tidak dapat berubah/diubah bahkan oleh program itu sendiri. **Literal** sendiri merupakan konstanta yang nilainya kita tulis secara eksplisit pada kode.  
+| Jenis Literal        | Contoh                        | Tipe Default       |
+|----------------------|-------------------------------|--------------------|
+| **Bilangan bulat**    | `25`, `-100`, `0`, `300`       | `int`              |
+| **Bilangan real (floating)** | `3.14`, `-45.67`, `0.001`, `1000.00` | `double`           |
+| **Karakter**          | `'Z'`, `'9'`, `'!'`, `' '`     | `char`             |
+| **String**            | `"Hello"`, `"123"`, `"world!"` | `const char[6]`    |  
 
+## 4.1. Bilangan Bulat dan Bilangan Real  
+Terdapat tiga cara untuk menuliskan literal dalam bilangan bulat, yaitu :  
+* **Basis 10 (Desimal)**  
+Ditulis seperti bilangan pada umumnya. Contohnya `500`, `-23`, dan lainnya.  
+* **Basis 8 (Oktal)**  
+Diawali dengan angka `0` yang kemudian diikuti dengan bilangan oktal. Contohnya `077`, `033`, `021`.  
+* **Basis 16 (Heksadesimal)**  
+Diawali dengan `0x` yang kemudian diikuti bilangan heksadesimal. Contohnya `0x7f`, `0x521`.
+  
+Sedangkan untuk literal yang menggunakan bilangan real (_floating_) dapat ditulis dengan menggunakan pemisah tanda titik (`.`) di antara bilangan bulat dan pecahannya. Contohnya, `2.341`, `-11.99`, `0.000112`.  
+
+## 4.2. Karakter  
+Literal jenis ini dapat ditulis dengan mengapitnya menggunakan tanda petik (`' ... '`). Misal karakter A ditulis sebagai `'A'`. Selain karakter biasa, ada juga karakter khusus yang memiliki fungsi khusus atau tidak dapat dituliskan secara langsung dalam bentuk aslinya yang disebut sebagai **escape sequence**. Berikut adalah beberapa escape sequence yang tersedia dalam C :  
 | Escape Sequence | Karakter           |
 |-----------------|--------------------|
 | `\b`            | Backspace           |
@@ -166,11 +219,42 @@ Aturan penamaannya :
 | `\?`            | Tanda tanya (`?`)    |
 | `\0`            | Karakter null (`\0`) |  
 
-*Pada bagian ini jelaskanlah cara menuliskan literal karakter pada bahasa C dan jelaskanlah karakter karakter khusus pada bahasa C seperti \n, \b dan lain lain*
 ## 4.3 String
 *Pada bagian ini jelaskanlah string secara singkat dan berikanlah contoh sederhana implementasinya (contoh: string "hello world' pada printf("hello world")* 
-## 4.4. Mendefinisikan Variabel Konstanta
-*Jelaskanlah cara mendefinisikan Variabel konstanta baik menggunakan const maupun menggunakan #define*
+## 4.4. Mendefinisikan Variabel Konstanta  
+Variabel dapat dibuat konstan nilainya agar tidak dapat berubah maupun diubah selama program berjalan dengan menggunakan dua cara :  
+* **Menggunakan Const**  
+Menambahkan keyword `const` saat pendefinisian variabel. Perlu diperhatikan bahwa definisi variabel konstan harus disertai inisialisasinya.
+```c
+const tipe_data nama_var = <nilai yang bersesuaian>
+```  
+Misalnya,  
+```c  
+const int    konstInt = 25;  
+const double konstDouble = 25.88;  
+```  
+Segala bentuk perubahan yang dilakukan terhadap variabel konstan akan menyebabkan error.
+```c
+const int konstInt = 25;  
+konsInt = 88// Error
+```  
+
+* **Menggunakan #define**  
+Cara lain dengan menggunakan _preprocessor directive_ `#define`.
+```
+#define nama <nilai yang bersesuaian>
+```
+Misalnya,  
+```c
+#define konstInt    25  
+#define konstDouble 25.88  
+  
+int main()  
+{  
+    int    a = konstInt;  
+    double b = konstDouble;  
+}  
+```  
 
 # 5. Input dan Output Dasar
 *Jelaskanlah apa itu Input dan Output dalam pemrograman C*
