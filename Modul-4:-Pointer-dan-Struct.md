@@ -313,7 +313,7 @@ int main() {
 }
 ```
 
-**Penjelasan : **
+**Penjelasan :**
 - **Array di dalam struct** memudahkan kita mengelola data yang berkaitan langsung dengan satu entitas.
 - `mhs1.nilai[0]`, `mhs1.nilai[1]`, dan `mhs1.nilai[2]` masing-masing menyimpan nilai ujian pertama, kedua, dan ketiga untuk `mhs1`.
 
