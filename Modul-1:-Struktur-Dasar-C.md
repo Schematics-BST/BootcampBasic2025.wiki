@@ -365,16 +365,51 @@ Aritmatika sendiri berarti **operasi matematika**, contohnya seperti penambahan,
 | `/`    | Pembagian pada dua operan               |
 | `%`    | Menghitung sisa pembagian dua operan (modulo) |  
 
-*Jelaskanlah apa saja yang termasuk operator Aritmatika dan berikan satu program penggunaan semua operator aritmatika sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+Contoh :  
+```c
+#include <stdio.h>
+
+int main(){
+    int a = 10;
+    int b = 5;
+
+    printf("Hasil a + b: %d\n", a + b);
+    printf("Hasil a - b: %d\n", a - b);
+    printf("Hasil a * b: %d\n", a * b);
+    printf("Hasil a / b: %d\n", a / b);
+    printf("Hasil a % b: %d\n", a % b);
+
+}
+```  
+Output :  
+```c
+Hasil a + b: 15
+Hasil a - b: 5
+Hasil a * b: 50
+Hasil a / b: 2
+Hasil a b: 0
+```
+
 ## 6.2. Operator Assignment  
 Digunakan untuk melakukan **pengisian** (_assign_) sebuah nilai ke variabel. Simbol yang digunakan adalah tanda sama dengan (`=`).
-Misalnya : 
+Misalnya :  
 ```c
-int x, y;  
-x = 2;  
-y = 3;  
-x = x + y; // x = 5  
-y = x + x; // y = 5 + 5 = 10 
+#include <stdio.h>
+
+int main(){
+    int x, y;  
+    x = 2;  
+    y = 3;  
+    x = x + y;  
+    y = x + x; 
+    printf("Nilai x baru : %d\n", x);
+    printf("Nilai y baru : %d\n", y);
+} 
+```
+Output :  
+```
+Nilai x baru : 5
+Nilai y baru : 10
 ```
 
 ## 6.3. Operator Relasional  
@@ -386,9 +421,34 @@ Operator ini digunakan untuk **memeriksa relasi dan membandingkan nilai** dari d
 | Lebih besar               | `>`    | Membandingkan apakah operan pertama lebih besar nilainya dari operan kedua. |
 | Lebih kecil               | `<`    | Membandingkan apakah operan pertama lebih kecil nilainya dari operan kedua. |
 | Lebih besar sama dengan   | `>=`   | Membandingkan apakah operan pertama lebih besar atau sama nilainya dari operan kedua. |
-| Lebih kecil sama dengan   | `<=`   | Membandingkan apakah operan pertama lebih kecil atau sama nilainya dari operan kedua. |
+| Lebih kecil sama dengan   | `<=`   | Membandingkan apakah operan pertama lebih kecil atau sama nilainya dari operan kedua. |  
 
-*Jelaskanlah apa saja yang termasuk operator Relasional dan berikan satu program penggunaan semua operator Relasional sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+Contoh :  
+```c
+#include <stdio.h>
+
+int main(){
+    int a = 4;
+    int b = 3;
+
+    printf("a == b = %d\n", a == b);
+    printf("a != b = %d\n", a != b);
+    printf("a > b = %d\n", a > b);
+    printf("a < b = %d\n", a < b);
+    printf("a >= b = %d\n", a >= b);
+    printf("a <= b = %d\n", a <= b); 
+}
+```
+Output :  
+```c
+a == b = 0 // 4 = 3 (salah)
+a != b = 1 // 4 ≠ 3 (benar)
+a > b = 1 // 4 > 3 (benar)
+a < b = 0 // 4 < 3 (salah)
+a >= b = 1 //4 ≥ 3 (benar)
+a <= b = 0 // 4 ≤ 3 (salah)
+```  
+
 ## 6.4. Operator Logika  
 Digunakan untuk **tes kondisi/ekspresi** apakah kondisi tersebut benar atau salah. Hanya akan menghasilkan nilai `TRUE` yang direpresentasikan dengan angka `1` jika benar dan `FALSE` oleh angka `0` jika salah. Operator-operator logika diantaranya sebagai berikut : 
 | Operator      | Simbol | Keterangan |
@@ -397,7 +457,31 @@ Digunakan untuk **tes kondisi/ekspresi** apakah kondisi tersebut benar atau sala
 | Logical AND   | `&&`   | Operator AND menghasilkan nilai `TRUE` jika **kedua** operan mempunyai nilai `TRUE`. |
 | Logical OR    | `\|\|`   | Operator OR menghasilkan nilai `TRUE` jika **salah satu** operan mempunyai nilai `TRUE`. |  
 
-*Jelaskanlah apa saja yang termasuk operator Logika dan berikan satu program penggunaan semua operator Logika sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+Contoh : 
+```c
+#include <stdio.h>
+
+int main(){
+    int a = 1; // true
+    int b = 0; // false
+
+    // logika NOT
+    printf("!a = %d\n", !a);
+
+    // logika AND
+    printf("a && b = %d\n", a && b);
+
+    // logika OR
+    printf("a || b = %d\n", a || b);    
+}
+```
+Output : 
+```
+!a = 0
+a && b = 0
+a || b = 1
+```
+
 ## 6.5. Operator Bitwise 
 Digunakan untuk melakukan operasi pada dua operan dalam skala binary (basis 2). Di bawah ini adalah tabel perbedaan cara kerja operator bitwise :  
 | Operator       | Simbol | Keterangan |
