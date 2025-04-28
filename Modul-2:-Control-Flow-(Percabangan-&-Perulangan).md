@@ -9,6 +9,7 @@
     3. Perulangan For
     4. Perulangan Nested (Bersarang)
     5. Break dan Continue
+    6. Infinite Loop
 
 # 1. Percabangan
 *Pada bagian ini, jelaskanlah konsep percabangan dalam pemrograman*
