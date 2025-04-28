@@ -496,30 +496,31 @@ Digunakan untuk melakukan operasi pada dua operan dalam skala binary (basis 2). 
 Contoh :  
 ```c
 #include <stdio.h>
+
 int main()
 {
     // a = 5 (00000101 in 8-bit binary), b = 9 (00001001 in
     // 8-bit binary)
     unsigned int a = 5, b = 9;
 
-    // The result is 00000001
+    // The result is 00000001 = 1
     printf("a = %u, b = %u\n", a, b);
     printf("a & b = %u\n", a & b);
 
-    // The result is 00001101
+    // The result is 00001101 = 13
     printf("a | b = %u\n", a | b);
 
-    // The result is 00001100
+    // The result is 00001100 = 12
     printf("a ^ b = %u\n", a ^ b);
 
-    // The result is 11111111111111111111111111111010
+    // The result is 11111111111111111111111111111010 = 4294967290
     // (assuming 32-bit unsigned int)
     printf("~a = %u\n", a = ~a);
 
-    // The result is 00010010
+    // The result is 00010010 = 18
     printf("b << 1 = %u\n", b << 1);
 
-    // The result is 00000100
+    // The result is 00000100 = 4
     printf("b >> 1 = %u\n", b >> 1);
 
     return 0;
