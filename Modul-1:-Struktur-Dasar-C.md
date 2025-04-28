@@ -493,7 +493,49 @@ Digunakan untuk melakukan operasi pada dua operan dalam skala binary (basis 2). 
 | SHIFT LEFT     | `<<`   | Menggeser bit ke kiri sebanyak `n` (operan kedua). |
 | SHIFT RIGHT    | `>>`   | Menggeser bit ke kanan sebanyak `n` (operan kedua). |  
 
-*Jelaskanlah apa saja yang termasuk operator Bitwise dan berikan satu program penggunaan semua operator Bitwise sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+Contoh :  
+```c
+#include <stdio.h>
+int main()
+{
+    // a = 5 (00000101 in 8-bit binary), b = 9 (00001001 in
+    // 8-bit binary)
+    unsigned int a = 5, b = 9;
+
+    // The result is 00000001
+    printf("a = %u, b = %u\n", a, b);
+    printf("a & b = %u\n", a & b);
+
+    // The result is 00001101
+    printf("a | b = %u\n", a | b);
+
+    // The result is 00001100
+    printf("a ^ b = %u\n", a ^ b);
+
+    // The result is 11111111111111111111111111111010
+    // (assuming 32-bit unsigned int)
+    printf("~a = %u\n", a = ~a);
+
+    // The result is 00010010
+    printf("b << 1 = %u\n", b << 1);
+
+    // The result is 00000100
+    printf("b >> 1 = %u\n", b >> 1);
+
+    return 0;
+}
+```  
+Output :  
+```
+a = 5, b = 9
+a & b = 1
+a | b = 13
+a ^ b = 12
+~a = 4294967290
+b << 1 = 18
+b >> 1 = 4
+```
+
 ## 6.6. Operator Increment dan Decrement
 **Increment (++)** bertugas untuk menambah nilai dari suatu variabel sebanyak satu. Kebalikannya, **decrement (--)** bertugas untuk mengurangkan nilai variabel sebanyak satu. Terdapat dua cara penggunaanya : 
 ### A. Prefix  
@@ -516,4 +558,3 @@ a = b--; // Nilai a sekarang adalah 5
 ```
 Dalam hal ini, instruksi `b = a++` akan menyebabkan nilai `a` di-_assign_ dahulu ke variabel `b`, kemudian baru ditambahkan satu. Akibatnya, variabel `b` akan mendapat nilai dari `a` sebelum terjadi penambahan.
 
-*Jelaskanlah apa saja yang termasuk operator Increment-Decrement dan berikan satu program penggunaan semua operator Increment-Decrement sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
