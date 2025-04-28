@@ -654,6 +654,52 @@ int main()
     return 0;
 }
 ```
+Dalam kode diatas ketika ingin mengetahui alurnya adalah sebagai berikut:
+1. Program mulai di fungsi `main()`.
+2. Panggil `power(2, 3)`:
+  * Karena m = 3 bukan 0, lanjut ke kasus rekursif → hitung 2 * `power(2, 2)`.
+3. Panggil `power(2, 2)`:
+  * Karena m = 2 bukan 0, lanjut → hitung 2 * `power(2, 1)`.
+4. Panggil `power(2, 1)`:
+  * Karena m = 1 bukan 0, lanjut → hitung 2 * `power(2, 0)`.
+5. Panggil `power(2, 0)`:
+  * Karena m = 0, base case tercapai → kembalikan 1.
+6. Kembali ke tumpukan rekursi (call stack):
+  * `power(2, 1)` mengembalikan 2 * 1 = 2.
+  * `power(2, 2)` mengembalikan 2 * 2 = 4.
+  * `power(2, 3)` mengembalikan 2 * 4 = 8.
+
+Fungsi `main()` mencetak 8 ke layar.
 
 Contoh lain yang sering ditemui dan dapat diselesaikan dengan fungsi rekursif ini adalah Barisan bilangan *Fibbonacci* :
 ```C
+#include <stdio.h>
+
+// Fungsi rekursif untuk menghitung suku ke-n dari deret Fibonacci
+int fibonacci(int n) {
+  if (n <= 1) {
+    return n; // Kasus dasar: F(0) = 0, F(1) = 1
+  } else {
+    return fibonacci(n - 1) + fibonacci(n - 2); // Panggil dirinya sendiri dengan n-1 dan n-2
+  }
+}
+
+int main() {
+  int n;
+  printf("Masukkan jumlah suku deret Fibonacci yang ingin ditampilkan: ");
+  scanf("%d", &n);
+
+  if (n <= 0) {
+    printf("Jumlah suku harus positif.\n");
+    return 1;
+  }
+
+  printf("Deret Fibonacci: ");
+  for (int i = 0; i < n; i++) {
+    printf("%d ", fibonacci(i));
+  }
+  printf("\n");
+
+  return 0;
+}
+```
