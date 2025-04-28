@@ -173,7 +173,7 @@ y = 10;
 Dalam hal ini, variabel x dan y akan mempunyai nilai masing-masing `-5` dan `10`.  
 
 ## 3.3. Inisialisasi Variabel  
-***Inisialisasi variabel*** adalah pendeklarasian dan pengisian nilai pada suatu variabel yang dilakukan dalam satu intruksi yang sama sekaligus. Inisialisasi berperan untuk memberikan nilai awal pada variabel tersebut.  
+**Inisialisasi variabel** adalah pendeklarasian dan pengisian nilai pada suatu variabel yang dilakukan dalam satu intruksi yang sama sekaligus. Inisialisasi berperan untuk memberikan nilai awal pada variabel tersebut.  
 ```
 tipe_data identifier_variabel = <nilai yang bersesuaian>;
 ```
@@ -219,11 +219,12 @@ Literal jenis ini dapat ditulis dengan mengapitnya menggunakan tanda petik (`' .
 | `\?`            | Tanda tanya (`?`)    |
 | `\0`            | Karakter null (`\0`) |  
 
-## 4.3 String
-*Pada bagian ini jelaskanlah string secara singkat dan berikanlah contoh sederhana implementasinya (contoh: string "hello world' pada printf("hello world")* 
+## 4.3 String  
+String digunakan untuk menyimpan **teks atau karakter**. Literal string diapit oleh tanda kutip (`" ... "`). Misalnya, `"Hello World"` pada `printf("Hello World")`. Bahasa C tidak memiliki tipe data string untuk membuat variabel string dengan mudah sehingga harus menggunakan array bertipe `char`.  
+
 ## 4.4. Mendefinisikan Variabel Konstanta  
 Variabel dapat dibuat konstan nilainya agar tidak dapat berubah maupun diubah selama program berjalan dengan menggunakan dua cara :  
-* **Menggunakan Const**  
+### A. Menggunakan Const  
 Menambahkan keyword `const` saat pendefinisian variabel. Perlu diperhatikan bahwa definisi variabel konstan harus disertai inisialisasinya.
 ```c
 const tipe_data nama_var = <nilai yang bersesuaian>
@@ -239,7 +240,7 @@ const int konstInt = 25;
 konsInt = 88// Error
 ```  
 
-* **Menggunakan #define**  
+### B. Menggunakan #define
 Cara lain dengan menggunakan _preprocessor directive_ `#define`.
 ```
 #define nama <nilai yang bersesuaian>
@@ -256,16 +257,106 @@ int main()
 }  
 ```  
 
-# 5. Input dan Output Dasar
-*Jelaskanlah apa itu Input dan Output dalam pemrograman C*
-## 5.1. Input
-*Jelaskanlah Input menggunakan scanf() dan berikanlah contoh program menggunakan scanf()*
-## 5.2. Output
-*Jelaskanlah Output menggunakan printf() dan berikanlah contoh program menggunakan printf()*
+# 5. Input dan Output Dasar  
+Agar program menjadi interaktif, kita bisa membuatnya menerima input dari keyboard dan menampilkan output ke layar konsol. Untuk keperluan input dan output ini, kita menggunakan fungsi-fungsi yang disediakan dalam library `<stdio.h>` (standard input output).
+## 5.1. Input  
+Input atau masukan digunakan untuk **menerima data/nilai** dari user yang kemudian dimasukkan pada variabel untuk diproses. Untuk melakukan input dari keyboard, fungsi yang dipakai adalah `scanf()`. Kita menggunakan format specifier untuk menentukan jenis tipe data yang diinputkan, kemudian nilai input akan di-_assign_ pada variabel.  
+```
+scanf("<format string>", &var1, &var2, &var3, ... dst);
+```
+Contohnya, program di bawah ini akan menerima input berupa bilangan bulat (integer) yang disimpan pada variabel `n`, kemudian mencetak nilai variabel `n` dengan format `n bernilai = <nilai yang diinputkan>`.  
+```c
+#include <stdio.h>  
+  
+int main()   
+{  
+    int n;  
+    scanf("%d", &n);  
+    printf("n bernilai = %d", n);  
+    return 0;  
+} 
+```  
+Misalkan diinputkan `5`, maka outputnya akan menjadi :  
+```
+n bernilai = 5
+```
 
-# 6. Operator
-*Jelaskanlah apa itu Operator, pada semua subbab dibawah berikanlah penjelasan jenis operator dan berikanlah contoh*
+## 5.2. Output  
+### A. Fungsi `printf()` 
+Untuk mencetak output pada layar, fungsi yang dipakai adalah `printf()`. Fungsi `printf()` dapat menerima string sebagai argumen. Dapat pula ditambahkan _escape sequence_ pada string. Misal :  
+```c
+#include <stdio.h>  
+  
+int main()   
+{  
+    printf("Ini adalah sebuah string\nAku adalah new-line\n\tAku adalah karakter \\tab");
+    return 0;  
+} 
+```  
+Outputnya,  
+```
+Ini adalah sebuah string
+Aku adalah new-line
+    Aku adalah karakter \\tab
+```  
+Memisahkan dua statement `printf()` pada baris berbeda bukan berarti akan mencetak pada baris berbeda juga. Contoh : 
+```c
+#include <stdio.h>  
+  
+int main()   
+{  
+    printf("Pikirmu aku akan");  
+    printf("Berpindah baris?");  
+    return 0;  
+}  
+```
+Output :  
+```
+Pikirmu aku akanBerpindah baris?
+```  
+
+### B. Output dengan Format Specifier   
+Untuk menampilkan nilai sebuah variabel, kita perlu memberikan argumen tambahan pada fungsi `printf()`. Argumen pertama dari `printf()` selalu berupa `string`. Jika ingin mencetak nilai variabel, kita bisa menambahkannya sebagai argumen kedua, ketiga, dan seterusnya dengan menggunakan **format specifier**. Setiap tipe data memiliki format specifiernya sendiri.  
+``` 
+printf(“<format string>”, var1, var2, var3, ... dst);
+```
+Misalnya, kita mempunyai dua variabel bertipe `int` dan `char` yakni `a = 5` dan `b = ‘Y’`. Kita hendak mencetak nilai dari a dan b dipisahkan oleh spasi, maka programnya seperti ini :  
+```c
+#include <stdio.h>  
+  
+int main()   
+{  
+    int  a = 5;  
+    char b = 'Y';  
+    printf("%d %c", a, b);  
+    return 0;  
+}
+```
+Output 
+```
+5 Y
+```
+Ilustrasinya seperti ini :  
+![Ilustrasi Output](https://drive.google.com/uc?export=view&id=13moUZgVYeoXv5o2NQfn2t0w6Xt93jqvG)  
+Dengan menggunakan format specifier yang sesuai dengan tipe data, kita bisa mencetak nilai dari variabel tersebut.
+* Fungsi `printf()` di atas akan mencetak sebuah `string` yang berisi nilai dari dua variabel, di mana terdapat dua format specifier yang dipisahkan oleh spasi.
+* **Format specifier pertama** merupakan milik tipe data `int` dan akan menampilkan nilai dari variabel pertama, yaitu `a`.
+* **Format specifier kedua** untuk tipe data `char`, yang akan mencetak nilai dari variabel kedua, yaitu `b`.  
+* Setiap format specifier akan mencocokkan dirinya dengan satu variabel, secara berurutan. Sehingga, kita bisa menuliskan beberapa format specifier di dalam string untuk mencetak banyak nilai sekaligus.
+Misalnya :  
+```c
+printf("Nilai dari a = %d, dan b = '%c'", a, b);    
+```
+Output 
+```
+Nilai dari a = 5, dan b = ‘Y’
+```
+
+# 6. Operator  
+**Operator** sendiri berarti sesuatu yang dapat melakukan operasi pada operan (variabel/nilai). Jenis-jenis operator diantaranya : 
+
 ## 6.1. Operator Aritmatika  
+Aritmatika sendiri berarti **operasi matematika**, contohnya seperti penambahan, pengurangan, perkalian, pembagian, dan lainnya. Simbol-simbol yang digunakan dalam operator ini sebagai berikut.
 | Simbol | Operasi                                | 
 |--------|----------------------------------------|
 | `+`    | Penjumlahan pada dua operan             |
@@ -275,9 +366,19 @@ int main()
 | `%`    | Menghitung sisa pembagian dua operan (modulo) |  
 
 *Jelaskanlah apa saja yang termasuk operator Aritmatika dan berikan satu program penggunaan semua operator aritmatika sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
-## 6.2. Operator Assignment
-*Jelaskanlah apa saja yang termasuk operator Assignment dan berikan satu program penggunaan semua operator Assignment sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
+## 6.2. Operator Assignment  
+Digunakan untuk melakukan **pengisian** (_assign_) sebuah nilai ke variabel. Simbol yang digunakan adalah tanda sama dengan (`=`).
+Misalnya : 
+```c
+int x, y;  
+x = 2;  
+y = 3;  
+x = x + y; // x = 5  
+y = x + x; // y = 5 + 5 = 10 
+```
+
 ## 6.3. Operator Relasional  
+Operator ini digunakan untuk **memeriksa relasi dan membandingkan nilai** dari dua operan. Jika benar akan menghasilkan nilai `TRUE` (direpresentasikan dengan angka `1`) dan jika salah akan menghasilkan `FALSE` (`0`).  
 | Operator                 | Simbol | Keterangan |
 |---------------------------|--------|------------|
 | Sama dengan               | `==`   | Memeriksa apakah kedua operan memiliki nilai yang sama. |
@@ -289,6 +390,7 @@ int main()
 
 *Jelaskanlah apa saja yang termasuk operator Relasional dan berikan satu program penggunaan semua operator Relasional sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.4. Operator Logika  
+Digunakan untuk **tes kondisi/ekspresi** apakah kondisi tersebut benar atau salah. Hanya akan menghasilkan nilai `TRUE` yang direpresentasikan dengan angka `1` jika benar dan `FALSE` oleh angka `0` jika salah. Operator-operator logika diantaranya sebagai berikut : 
 | Operator      | Simbol | Keterangan |
 |---------------|--------|------------|
 | Logical NOT   | `!`    | Operator NOT digunakan untuk membalikkan kondisi, `TRUE` menjadi `FALSE` dan `FALSE` menjadi `TRUE`. |
@@ -296,7 +398,8 @@ int main()
 | Logical OR    | `\|\|`   | Operator OR menghasilkan nilai `TRUE` jika **salah satu** operan mempunyai nilai `TRUE`. |  
 
 *Jelaskanlah apa saja yang termasuk operator Logika dan berikan satu program penggunaan semua operator Logika sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
-## 6.5. Operator Bitwise  
+## 6.5. Operator Bitwise 
+Digunakan untuk melakukan operasi pada dua operan dalam skala binary (basis 2). Di bawah ini adalah tabel perbedaan cara kerja operator bitwise :  
 | Operator       | Simbol | Keterangan |
 |----------------|--------|------------|
 | AND            | `&`    | Mengevaluasi bit dari dua operan. Menghasilkan `1` apabila keduanya `1`, jika tidak menghasilkan `0`. |
@@ -308,4 +411,25 @@ int main()
 
 *Jelaskanlah apa saja yang termasuk operator Bitwise dan berikan satu program penggunaan semua operator Bitwise sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
 ## 6.6. Operator Increment dan Decrement
+**Increment (++)** bertugas untuk menambah nilai dari suatu variabel sebanyak satu. Kebalikannya, **decrement (--)** bertugas untuk mengurangkan nilai variabel sebanyak satu. Terdapat dua cara penggunaanya : 
+### A. Prefix  
+Dengan cara meletakkan operator increment atau decrement di depan nama variabel. Cara kerjanya adalah menambah atau mengurangi nilai variabel sebanyak satu terlebih dahulu sebelum operan tersebut digunakan pada operasi lainnya pada sekuens instruksi yang sama. Misalnya : 
+```c
+int a, b;
+a = 5;
+b = ++a; // Nilai b sekarang adalah 6
+a = --b; // Nilai a sekarang adalah 5
+```
+Dalam hal ini, instruksi `b = ++a` akan menyebabkan nilai `a` ditambahkan satu terlebih dahulu baru nilainya di-_assign_ ke variabel `b`.
+
+### B. Postfix  
+Postfix dapat dilakukan dengan meletakkan operator increment atau decrement di belakang nama variabel. Cara kerjanya, nilai variabel akan ditambah satu setelah operan digunakan pada operasi lainnya pada sekuens instruksi yang sama. Misalnya :  
+```c
+int a, b;
+a = 5;
+b = a++; // Nilai b sekarang adalah 5
+a = b--; // Nilai a sekarang adalah 5
+```
+Dalam hal ini, instruksi `b = a++` akan menyebabkan nilai `a` di-_assign_ dahulu ke variabel `b`, kemudian baru ditambahkan satu. Akibatnya, variabel `b` akan mendapat nilai dari `a` sebelum terjadi penambahan.
+
 *Jelaskanlah apa saja yang termasuk operator Increment-Decrement dan berikan satu program penggunaan semua operator Increment-Decrement sebagai contoh (buatlah sesederhana mungkin dan berikan outputnya)*
