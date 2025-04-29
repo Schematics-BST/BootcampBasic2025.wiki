@@ -34,28 +34,25 @@
     5. Operator Bitwise
     6. Operator Increment dan Decrement
 
-### Modul 2: Control FLow (Percabangan & Perulangan)
-1. Percabangan
-    1. Percabangan If dan If-Else
-    2. Percabangan Switch-Case
-2. Perulangan
-    1. Perulangan While
-    2. Perulangan Do-While
-    3. Perulangan For
-    4. Perulangan Nested (Bersarang)
-    5. Break dan Continue
+### [Modul 2: Control FLow (Percabangan & Perulangan)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan))
+* [_Control Flow_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#control-flow)
+1. [Percabangan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#1-percabangan)
+    1. [Percabangan _if-else_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#11-percabangan-if-else)
+         * [_if_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#if)
+         * [_if-else_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#if-else)
+         * [_if-else if_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#if-else-if)
+         * [_Nested if_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#nested-if)
+    2. [Percabangan _Switch-Case_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#12-switch-case)
 
-### Modul 3: Array, String, dan Fungsi
-1. Array
-    1. Deklarasi Array
-    2. Dimensi Array
-2. String
-    1. Deklarasi dan Inisialisasi string
-    2. Operasi Dasar String
-3. Fungsi
-    1. Deklarasi Fungsi
-    2. Parameter dan Return Values
-    3. Fungsi Rekursi
+2. [Perulangan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#2-perulangan)
+    1. [Perulangan _While_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#21-perulangan-while)
+    2. [Perulangan _Do-While_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#22-perulangan-do-while)
+    3. [Perulangan _For_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#23-perulangan-for)
+    4. [_Nested looping_ (Perulangan bersarang)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#24-nested-looping-perulangan-bersarang)
+    5. [_Break_ dan _Continue_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#25-break-dan-continue)
+         * [_Break_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#break)
+         * [_Continue_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#countinue)
+    6. [_Infinite Loop_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#26-infinite-loop)
 
 ### Modul 4: Pointer dan Struct
 1. Pointer
