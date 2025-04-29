@@ -628,15 +628,15 @@ Program sebelumnya akan terus mencetak tanpa henti karena fungsi tersebut tidak 
 
 Kita ambil contoh fungsi rekursif untuk memangkatkan suatu bilangan bulat. Didefinisikan perpangkatan sebuah bilangan a pangkat m sebagai `power(a, m)`, berarti dapat dituliskan:
 
-power(a, m)=a\times a\times a\times \cdots (m-kali)
+$power(a, m)=a\times a\times a\times \cdots (m-kali)$
 
 Atau dapat didefinisikan sebagai fungsi rekursif:
 
-power(a, m)=a\times power(a,m-1)
+$power(a, m)=a\times power(a,m-1)$
 
 Dengan base case-nya adalah:
 
-power(a, 0)= 1
+$power(a, 0)= 1$
 
 Dapat diperhatikan bahwa base case dari fungsi `power(a, m)` adalah ketika `power(a, 0)` yang menghasilkan 1. Ketika sudah mencapai *base case*, maka **tidak perlu melakukan pemanggilan fungsi itu lagi**.
 ```C
