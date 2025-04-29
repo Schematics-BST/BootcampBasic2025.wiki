@@ -1,29 +1,29 @@
 ## Daftar Isi
 
-1. Struktur Umum
-    1. Contoh Program : "Hello World"
-    2. Struktur Program
-    3. Komentar
-2. Keyword
-3. Identifier dan Variabel
-    1. Deklarasi dan Definisi Variabel
-    2. Pengisian Nilai pada Variabel
-    3. Inisialisasi Variabel 
-4. Konstanta dan Literal
-    1. Bilangan Bulat dan Bilangan Real (Float)
-    2. Karakter
-    2. String
-    4. Mendefinisikan Variabel Konstan
-5. Input dan Output
-    1. Input
-    2. Output
-6. Operator
-    1. Operator Aritmatika
-    2. Operator Assignment
-    3. Operator Relasional
-    4. Operator Logika
-    5. Operator Bitwise
-    6. Operator Increment dan Decrement
+1. [Struktur Umum](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#1-struktur-umum)
+    1. [Contoh Program : "Hello World"](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#11-contoh-program--hello-world)
+    2. [Struktur Program](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#12-struktur-program)
+    3. [Komentar](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#13-komentar)
+2. [Keyword](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#2-keyword)
+3. [Identifier dan Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#3-identifier-dan-variabel)
+    1. [Deklarasi dan Definisi Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#31-deklarasi-dan-definisi-variabel)
+    2. [Pengisian Nilai pada Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#32-pengisian-nilai-variabel)
+    3. [Inisialisasi Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#33-inisialisasi-variabel)
+4. [Konstanta dan Literal](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#4-konstanta-dan-literal)
+    1. [Bilangan Bulat dan Bilangan Real (Float)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#41-bilangan-bulat-dan-bilangan-real)
+    2. [Karakter](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#42-karakter)
+    2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#43-string)
+    4. [Mendefinisikan Variabel Konstan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#44-mendefinisikan-variabel-konstanta)
+5. [Input dan Output Dasar](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#5-input-dan-output-dasar)
+    1. [Input](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#51-input)
+    2. [Output](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#52-output)
+6. [Operator](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#6-operator)
+    1. [Operator Aritmatika](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#61-operator-aritmatika)
+    2. [Operator Assignment](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#62-operator-assignment)
+    3. [Operator Relasional](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#63-operator-relasional)
+    4. [Operator Logika](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#64-operator-logika)
+    5. [Operator Bitwise](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#65-operator-bitwise)
+    6. [Operator Increment dan Decrement](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1%3A-Struktur-Dasar-C/_edit#66-operator-increment-dan-decrement)
 
 # 1. Struktur Umum
 ## 1.1. Contoh Program : "Hello World"  
@@ -456,7 +456,7 @@ Digunakan untuk **tes kondisi/ekspresi** apakah kondisi tersebut benar atau sala
 | Logical NOT   | `!`    | Operator NOT digunakan untuk membalikkan kondisi, `TRUE` menjadi `FALSE` dan `FALSE` menjadi `TRUE`. |
 | Logical AND   | `&&`   | Operator AND menghasilkan nilai `TRUE` jika **kedua** operan mempunyai nilai `TRUE`. |
 | Logical OR    | `\|\|`   | Operator OR menghasilkan nilai `TRUE` jika **salah satu** operan mempunyai nilai `TRUE`. |  
-
+Umumnya, operator ini digunakan bersamaan dengan operator relasional untuk melakukan tes pada ekspresi yang berhubungan dengan kebenaran suatu kondisi. Biasanya sering dipakai untuk percabangan.  
 Contoh : 
 ```c
 #include <stdio.h>
@@ -477,7 +477,7 @@ int main(){
 ```
 Output : 
 ```
-!a = 0
+!a = 0 
 a && b = 0
 a || b = 1
 ```
@@ -499,29 +499,15 @@ Contoh :
 
 int main()
 {
-    // a = 5 (00000101 in 8-bit binary), b = 9 (00001001 in
-    // 8-bit binary)
-    unsigned int a = 5, b = 9;
+    int a = 5, b = 9;
+    printf("a = %d, b = %d\n", a, b);
 
-    // The result is 00000001 = 1
-    printf("a = %u, b = %u\n", a, b);
-    printf("a & b = %u\n", a & b);
-
-    // The result is 00001101 = 13
-    printf("a | b = %u\n", a | b);
-
-    // The result is 00001100 = 12
-    printf("a ^ b = %u\n", a ^ b);
-
-    // The result is 11111111111111111111111111111010 = 4294967290
-    // (assuming 32-bit unsigned int)
-    printf("~a = %u\n", a = ~a);
-
-    // The result is 00010010 = 18
-    printf("b << 1 = %u\n", b << 1);
-
-    // The result is 00000100 = 4
-    printf("b >> 1 = %u\n", b >> 1);
+    printf("a & b = %d\n", a & b);
+    printf("a | b = %d\n", a | b);
+    printf("a ^ b = %d\n", a ^ b);
+    printf("~a = %d\n", a = ~a);
+    printf("b << 1 = %d\n", b << 1);
+    printf("b >> 1 = %d\n", b >> 1);
 
     return 0;
 }
@@ -532,11 +518,47 @@ a = 5, b = 9
 a & b = 1
 a | b = 13
 a ^ b = 12
-~a = 4294967290
+~a = -6
 b << 1 = 18
 b >> 1 = 4
 ```
-
+**Penggunaan tiap operator bitwise :**  
+* Bitwise AND
+```
+ 5 = (0101)
+ 9 = (1001)
+------------ &
+ 1 = (0001)
+```
+* Bitwise OR
+```
+ 5 = (0101)
+ 9 = (1001)
+------------ |
+13 = (1101)
+```
+* Bitwise XOR
+```
+ 5 = (0101)
+ 9 = (1001)
+------------ ^
+12 = (1100)
+```
+* Bitwise COMPLEMENT
+```
+ 5 = (0101)
+~5 = (1010) = -6 
+```
+* Bitwise SHIFT LEFT
+```
+     9 = (01001)
+9 << 1 = (10010) = 18
+```
+* Bitwise SHIFT RIGHT
+```
+     9 = (01001)
+9 >> 1 = (00100) = 4
+```
 ## 6.6. Operator Increment dan Decrement
 **Increment (++)** bertugas untuk menambah nilai dari suatu variabel sebanyak satu. Kebalikannya, **decrement (--)** bertugas untuk mengurangkan nilai variabel sebanyak satu. Terdapat dua cara penggunaanya : 
 ### A. Prefix  
