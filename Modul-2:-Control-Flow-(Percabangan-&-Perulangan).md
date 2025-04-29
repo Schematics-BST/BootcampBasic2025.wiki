@@ -1,22 +1,22 @@
 ## Daftar Isi
 * [_Control Flow_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#control-flow)
-1. Percabangan
-    1. Percabangan _if-else_
-         * _if_
-         * _if-else_
-         * _if-else if_
-         * _Nested if_
-    2. Percabangan _Switch-Case_
+1. [Percabangan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#1-percabangan)
+    1. [Percabangan _if-else_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#11-percabangan-if-else)
+         * [_if_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#if)
+         * [_if-else_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#if-else)
+         * [_if-else if_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#if-else-if)
+         * [_Nested if_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#nested-if)
+    2. [Percabangan _Switch-Case_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#12-switch-case)
 
-2. Perulangan
-    1. Perulangan _While_
-    2. Perulangan _Do-While_
-    3. Perulangan _For_
-    4. _Nested looping_ (Perulangan bersarang)
-    5. _Break_ dan _Continue_
-         * _Break_
-         * _Continue_
-    6. _Infinite Loop_
+2. [Perulangan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#2-perulangan)
+    1. [Perulangan _While_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#21-perulangan-while)
+    2. [Perulangan _Do-While_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#22-perulangan-do-while)
+    3. [Perulangan _For_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#23-perulangan-for)
+    4. [_Nested looping_ (Perulangan bersarang)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#24-nested-looping-perulangan-bersarang)
+    5. [_Break_ dan _Continue_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#25-break-dan-continue)
+         * [_Break_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#break)
+         * [_Continue_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#countinue)
+    6. [_Infinite Loop_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#26-infinite-loop)
 
 # _Control FLow_
 _Control Flow_ adalah cara kita mengatur jalan pernyataan, instruksi, dan pemanggilan fungsi suatu program. Tanpa _control flow_, program kita hanya bergerak / dieksekusi baris per baris dari atas ke bawah saja (**_sequential_**). Tetapi dengan _control flow_, kamu bisa mengubah urutan ini berdasarkan kondisi tertentu atau melakukan pengulangan. _Control flow_ pada bahasa C ada 2, yaitu percabangan (**_selection_**) dan perulangan (**_repetition_**).
