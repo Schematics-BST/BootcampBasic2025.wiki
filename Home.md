@@ -57,13 +57,13 @@
     2. Parameter dan Return Values
     3. Fungsi Rekursi
 
-###Modul 4: Pointer dan Struct
-    1.Pointer
-    2.Variabel Pointer
-    3.Pointer Array dan Fungsi
-    4.Struct
-    5.Deklarasi dan Variabel
-    6.Array of Struct
+### Modul 4: Pointer dan Struct
+1. Pointer
+2. Variabel Pointer
+3. Pointer Array dan Fungsi
+4. Struct
+5. Deklarasi dan Variabel
+6. Array of Struct
 
 ### Modul X: Instalasi C
 1. Pengenalan MinGW
