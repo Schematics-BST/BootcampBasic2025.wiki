@@ -1,5 +1,5 @@
 ## Daftar Isi
-* _Control Flow_
+* [_Control Flow_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#control-flow)
 1. Percabangan
     1. Percabangan _if-else_
          * _if_
