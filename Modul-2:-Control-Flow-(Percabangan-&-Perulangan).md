@@ -516,4 +516,4 @@ int main()
 }
 ```
 
-Program tersebut akan mencetak angka dari 1 menurun terus tanpa henti karena menggunakan perulangan `for (i = 1; i <= 100; i--)`, di mana nilai `i` di-`decrement` (terus berkurang), sehingga kondisi `i <= 100` selalu terpenuhi. Akibatnya, perulangan tidak pernah berhenti dan menciptakan `infinite loop`.
+Program tersebut akan mencetak angka dari 1 menurun terus tanpa henti karena menggunakan perulangan `for (i = 1; i <= 100; i--)`, di mana nilai `i` di-_decrement_ (terus berkurang), sehingga kondisi `i <= 100` selalu terpenuhi. Akibatnya, perulangan tidak pernah berhenti dan menciptakan `infinite loop`.
