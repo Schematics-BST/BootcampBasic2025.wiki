@@ -211,7 +211,7 @@ Tidak Lulus karena kehadiran kurang
 ```
 
 
-## 1.2. Switch-Case
+## 1.2. Percabangan _Switch-Case_
 Selain penggunaan _statement_ `if` untuk memilih diantara banyak alternatif, terdapat pula _statement_ `switch` yang memiliki fungsi yang sama, untuk memilih diantara banyak alternatif berdasarkan sebuah kondisi. Kondisi pada _statement_ `switch` berisi ekspresi yang dapat menggunakan sebuah variabel tunggal bertipe `int` atau `char` yang akan diperiksa nilainya di setiap _blok case_.
 Sintaks untuk `Switch-Case` adalah sebagai berikut:
 ```c
