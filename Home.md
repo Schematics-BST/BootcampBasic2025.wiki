@@ -3,10 +3,10 @@
 # Daftar Isi
 
 
-### Modul 0: Modul 0: Pengenalan
-    1.Pengenalan Pemrograman
-    2.Bahasa C
-    3.Pengenalan Compiler
+### Modul 0: Pengenalan
+1. Pengenalan Pemrograman
+2. Bahasa C
+3. Pengenalan Compiler
 
 ### Modul 1: Struktur Dasar C
 1. Struktur Umum
