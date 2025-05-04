@@ -24,5 +24,11 @@ Berikut adalah langkah langkah installasi MinGW untuk OS Windows:
 
 # 3. IDE untuk C
 
-*pada bagian ini, jelaskan cara menginstall Integrated Development Environment (IDE) yang dapat digunakan untuk membuat program dengan bahasa C dan cara mengatur IDE tersebut agar dapat digunakan*
+Untuk membuat program menggunakan bahasa C, Anda memerlukan sebuah Integrated Development Environment (IDE) yang dapat mempermudah proses penulisan, kompilasi, dan debugging kode. Salah satu editor teks yang sangat populer dan dapat digunakan untuk pengembangan bahasa C adalah Visual Studio Code (VSCode) yang juga dapat digunakan sebagai IDE dengan menggunakan konfigurasi dan ekstensi yang diperlukan.
+
+Berikut adalah langkah langkah Installasi Visual Studio Code untuk pemrograman menggunakan C:
+1. Kunjungi situs resmi VSCode: https://code.visualstudio.com/
+2. Unduh dan instal sesuai dengan sistem operasi yang digunakan
+3. Buka VSCode, lalu buka Extensions (Ctrl+Shift+X)
+4. Cari ekstensi "C/C++" yang dikembangkan oleh Microsoft dan install ekstensi tersebut
 
