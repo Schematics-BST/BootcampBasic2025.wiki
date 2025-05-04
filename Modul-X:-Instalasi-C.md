@@ -7,8 +7,20 @@
 MinGW adalah singkatan dari Minimalist GNU for Windows, yaitu sebuah kumpulan development tools (terutama compiler seperti GCC) yang memungkinkan kita untuk meng-compile program C, C++, dan bahasa lainnya di OS Windows
 
 # 2. Instalasi MinGW
+Berikut adalah langkah langkah installasi MinGW untuk OS Windows:
+1. Unduh MinGW Setup Installer menggunakan link: https://sourceforge.net/projects/mingw/
+2. Buka MinGW Installer yang sudah di unduh
+3. Klik Install (Opsional: Ubah directory instalasi)
+4. Setelah itu kalian akan di sambut dengan MinGW Installation Manager, disini disarankan agar kalian melakukan mark for installation di semua package
+5. Lalu pergi ke tombol "Installation" di pojok kiri atas dan klik apply
+6. Setelah Installasi sudah terselesaikan, tutup installernya dan pergi ke directory MinGW
+7. Masuk ke dalam folder bin di dalam directory MinGW (/MinGW/bin/), lakukan copy pada directorynya
+8. Lakukan right click pada Windows logo pada taskbar dan click "System"
+9. Kalian akan disambut dengan detail dari system, disini kalian click "Advanced System Settings"
+10. Lalu klik ke tombol "Environment Variables"
+11. Lalu klik "Path" pada kolom "System variables" dan klik edit
+12. Klik New dan lakukan paste directory yang telah kalian copy
 
-*pada bagian ini, jelaskan cara menginstall MinGW secara beruntun. sertakan pula media berupa gambar atau video untuk mempermudah pembaca dalam memahami tahap instalasinya*
 
 # 3. IDE untuk C
 
