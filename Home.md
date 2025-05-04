@@ -21,7 +21,7 @@
 4. [Konstanta dan Literal](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#4-konstanta-dan-literal)
     1. [Bilangan Bulat dan Bilangan Real (Float)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#41-bilangan-bulat-dan-bilangan-real)
     2. [Karakter](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#42-karakter)
-    2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#43-string
+    2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#43-string)
     4. [Mendefinisikan Variabel Konstan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#44-mendefinisikan-variabel-konstanta)
 5. Input dan Output
     1. Input
