@@ -3,7 +3,7 @@
 # Daftar Isi
 
 
-### Modul 0: Pengenalan
+### [Modul 0: Pengenalan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan)
 1. Pengenalan Pemrograman
 2. Bahasa C
 3. Pengenalan Compiler
