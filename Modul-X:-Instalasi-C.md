@@ -4,8 +4,7 @@
 3. IDE untuk C
 
 # 1. Pengenalan MinGW
-
-*pada bagian ini, jelaskan pengertian dari Minimalist GNU for Windows (MinGW) dan alasan mengapa MinGW diperlukan. Jelaskan pula fungsi dan kegunaannya bila perlu*
+MinGW adalah singkatan dari Minimalist GNU for Windows, yaitu sebuah kumpulan development tools (terutama compiler seperti GCC) yang memungkinkan kita untuk meng-compile program C, C++, dan bahasa lainnya di OS Windows
 
 # 2. Instalasi MinGW
 
