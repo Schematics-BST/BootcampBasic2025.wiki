@@ -61,18 +61,18 @@
 2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#2-string)
     1. [Deklarasi dan Inisialisasi string](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#21-deklarasi-dan-inisialisasi-string)
     2. [Operasi Dasar String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#22-operasi-dasar-string)
-3. [Fungsi]
-    1. [Deklarasi Fungsi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#3-fungsi)
+3. [Fungsi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#3-fungsi)
+    1. [Deklarasi Fungsi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#31-deklarasi-fungsi)
     2. [Parameter dan Return Values](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#32-parameter-dan-return-values)
     3. [Fungsi Rekursi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#33-fungsi-rekursi)
 
-### Modul 4: Pointer dan Struct
-1. Pointer
-2. Variabel Pointer
-3. Pointer Array dan Fungsi
-4. Struct
-5. Deklarasi dan Variabel
-6. Array of Struct
+### [Modul 4: Pointer dan Struct](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct)
+1. [Pointer](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#1-pointer)
+    1. [Variabel Pointer](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#11-variabel-pointer)
+    2. [Pointer Array dan Fungsi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#12-pointer-array-dan-fungsi)
+2. [Struct](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#2-struct)
+    1. [Deklarasi dan Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#21-deklarasi-dan-variabel-struct)
+    2. [Array of Struct](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#22-array-of-struct)
 
 ### Modul X: Instalasi C
 1. Pengenalan MinGW
