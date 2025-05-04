@@ -54,6 +54,18 @@
          * [_Continue_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#countinue)
     6. [_Infinite Loop_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#26-infinite-loop)
 
+### Modul 3: Array dan String
+1. Array
+    1. Deklarasi Array
+    2. Dimensi Array
+2. String
+    1. Deklarasi dan Inisialisasi string
+    2. Operasi Dasar String
+3. Fungsi
+    1. Deklarasi Fungsi
+    2. Parameter dan Return Values
+    3. Fungsi Rekursi
+
 ### Modul 4: Pointer dan Struct
 1. Pointer
 2. Variabel Pointer
