@@ -9,20 +9,20 @@
 3. [Pengenalan Compiler](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan#3-pengenalan-compiler)
 
 ### Modul 1: Struktur Dasar C
-1. Struktur Umum
-    1. Contoh Program : "Hello World"
-    2. Struktur Program
-    3. Komentar
-2. Keyword
-3. Identifier dan Variabel
-    1. Deklarasi dan Definisi Variabel
-    2. Pengisian Nilai pada Variabel
-    3. Inisialisasi Variabel 
-4. Konstanta dan Literal
-    1. Bilangan Bulat dan Bilangan Real (Float)
-    2. Karakter
-    2. String
-    4. Mendefinisikan Variabel Konstan
+1. [Struktur Umum](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#1-struktur-umum)
+    1. [Contoh Program : "Hello World"](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#11-contoh-program--hello-world)
+    2. [Struktur Program](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#12-struktur-program)
+    3. [Komentar](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#13-komentar)
+2. [Keyword](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#2-keyword)
+3. [Identifier dan Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#3-identifier-dan-variabel)
+    1. [Deklarasi dan Definisi Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#31-deklarasi-dan-definisi-variabel)
+    2. [Pengisian Nilai pada Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#32-pengisian-nilai-variabel)
+    3. [Inisialisasi Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#33-inisialisasi-variabel)
+4. [Konstanta dan Literal](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#4-konstanta-dan-literal)
+    1. [Bilangan Bulat dan Bilangan Real (Float)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#41-bilangan-bulat-dan-bilangan-real)
+    2. [Karakter](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#42-karakter)
+    2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#43-string
+    4. [Mendefinisikan Variabel Konstan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#44-mendefinisikan-variabel-konstanta)
 5. Input dan Output
     1. Input
     2. Output
