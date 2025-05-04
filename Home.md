@@ -23,16 +23,16 @@
     2. [Karakter](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#42-karakter)
     2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#43-string)
     4. [Mendefinisikan Variabel Konstan](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#44-mendefinisikan-variabel-konstanta)
-5. Input dan Output
-    1. Input
-    2. Output
-6. Operator
-    1. Operator Aritmatika
-    2. Operator Assignment
-    3. Operator Relasional
-    4. Operator Logika
-    5. Operator Bitwise
-    6. Operator Increment dan Decrement
+5. [Input dan Output](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#5-input-dan-output-dasar)
+    1. [Input](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#51-input)
+    2. [Output](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#52-output)
+6. [Operator](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#6-operator)
+    1. [Operator Aritmatika](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#61-operator-aritmatika)
+    2. [Operator Assignment](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#62-operator-assignment)
+    3. [Operator Relasional](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#63-operator-relasional)
+    4. [Operator Logika](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#64-operator-logika)
+    5. [Operator Bitwise](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#65-operator-bitwise)
+    6. [Operator Increment dan Decrement](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#66-operator-increment-dan-decrement)
 
 ### [Modul 2: Control FLow (Percabangan & Perulangan)](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan))
 * [_Control Flow_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#control-flow)
