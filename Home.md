@@ -8,7 +8,7 @@
 2. [Bahasa C](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan#2-pengenalan-bahasa-c)
 3. [Pengenalan Compiler](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan#3-pengenalan-compiler)
 
-### Modul 1: Struktur Dasar C
+### [Modul 1: Struktur Dasar C](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C)
 1. [Struktur Umum](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#1-struktur-umum)
     1. [Contoh Program : "Hello World"](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#11-contoh-program--hello-world)
     2. [Struktur Program](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-1:-Struktur-Dasar-C#12-struktur-program)
