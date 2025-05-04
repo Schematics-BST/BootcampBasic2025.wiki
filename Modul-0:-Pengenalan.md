@@ -1,7 +1,7 @@
 ## Daftar Isi
-1. Pengenalan Pemrograman
-2. Pengenalan Bahasa C
-3. Pengenalan Compiler
+1. [Pengenalan Pemrograman](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan#1-pengenalan-pemrograman)
+2. [Bahasa C](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan#2-pengenalan-bahasa-c)
+3. [Pengenalan Compiler](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-0:-Pengenalan#3-pengenalan-compiler)
 
 # 1. Pengenalan Pemrograman
 Pemrograman adalah proses untuk membuat program komputer yang dapat dieksekusi untuk menyelesaikan tugas tertentu. Proses ini menggabungkan logika dan kreativitas untuk menyusun instruksi agar komputer bisa memahami dan menjalankan perintah dari programmer.
