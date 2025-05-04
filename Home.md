@@ -54,17 +54,17 @@
          * [_Continue_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#countinue)
     6. [_Infinite Loop_](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-2:-Control-Flow-(Percabangan-&-Perulangan)#26-infinite-loop)
 
-### Modul 3: Array dan String
-1. Array
-    1. Deklarasi Array
-    2. Dimensi Array
-2. String
-    1. Deklarasi dan Inisialisasi string
-    2. Operasi Dasar String
-3. Fungsi
-    1. Deklarasi Fungsi
-    2. Parameter dan Return Values
-    3. Fungsi Rekursi
+### [Modul 3: Array dan String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi)
+1. [Array](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#1-array)
+    1. [Deklarasi Array](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#11-deklarasi-array)
+    2. [Dimensi Array](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#12-dimensi-array)
+2. [String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#2-string)
+    1. [Deklarasi dan Inisialisasi string](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#21-deklarasi-dan-inisialisasi-string)
+    2. [Operasi Dasar String](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#22-operasi-dasar-string)
+3. [Fungsi]
+    1. [Deklarasi Fungsi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#3-fungsi)
+    2. [Parameter dan Return Values](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#32-parameter-dan-return-values)
+    3. [Fungsi Rekursi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#33-fungsi-rekursi)
 
 ### Modul 4: Pointer dan Struct
 1. Pointer
