@@ -128,7 +128,7 @@ Keyword merupakan **kata khusus yang telah dipesan** (_reserved_) pada bahasa pe
 
 # 3. Identifier dan Variabel  
 ### A. Identifier  
-**Identifier** merujuk pada penamaan sebuah entitas, seperti pada variabel, funsi, struct, dan lainnya. Nama untuk identifier harus unik karena bersifat sebagai identitas sebuah entitas, sehingga tidak boleh ada dua entitas dengan nama identifier sama.  
+**Identifier** merujuk pada penamaan sebuah entitas, seperti pada variabel, fungsi, struct, dan lainnya. Nama untuk identifier harus unik karena bersifat sebagai identitas sebuah entitas, sehingga tidak boleh ada dua entitas dengan nama identifier sama.  
 Aturan penamaannya :  
 * Identifier **bukan** merupakan keyword.  
 * Hanya boleh terdiri dari huruf _lowercase, uppercase_, digit, dan simbol underscore (_).  
