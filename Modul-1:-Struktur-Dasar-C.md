@@ -52,7 +52,7 @@ int main()
 }
 ```  
 * Baris ketiga menunjukkan nama dari fungsi dan **tipe return** (pengembalian) dari fungsi tersebut. Dalam hal ini, `int` merupakan tipe return yang dihasilkan oleh fungsi `main()`. Selain itu, terdapat `{` yang menandakan pembuka dari fungsi `main()`.  
-* Baris keempat sampai enam merupakan **tubuh** dari fungsi `main()` yang memerintahkan untuk mencetak **"Hello World"** menggunakan fungsi `printf()` dan return 0. Terakhir, jangan lupa tutup bracket dengan `}` untuk menunjukkan akhir dari fungsi `main()`.  
+* Baris keempat sampai tujuh merupakan **tubuh** dari fungsi `main()` yang memerintahkan untuk mencetak **"Hello World"** menggunakan fungsi `printf()` dan return 0. Terakhir, jangan lupa tutup bracket dengan `}` untuk menunjukkan akhir dari fungsi `main()`.  
 
 ### C. Whitespace  
 Dapat diperhatikan pada kode sebelumnya bahwa baris kedua **kosong** (tidak terdapat karakter apapun). Hal ini disebut sebagai **whitespace** yang biasanya ditujukan agar kode lebih mudah dibaca (tertata). Terdapa tiga jenis whitespace :  
@@ -61,16 +61,16 @@ Marupakan karakter kosong biasa hasil dari menekan tombol spasi sekali. Fungsiny
 * **Tab (tabulasi)**  
 Biasanya ditulis dengan `\t` dan digunakan untuk indentasi (perataan blok kode) sehingga kode lebih terstruktur dan mudah dibaca. Contohnya penulisan `printf()` dan `return` yang menjorok ke dalam.  
 * **New line (baris baru)**  
-Merupakan hasil dari menekan tombol `enter` atau biasa ditulis `\n`. Dalam hal ini ditunjukkan pada baris kedua dan keempat.  
+Merupakan hasil dari menekan tombol `enter` atau biasa ditulis `\n`. Dalam hal ini ditunjukkan pada baris kelima.  
 
 ### D. Statement  
 ```c
 printf("Hello, world!\n");  
 return 0;  
 ```  
-Terdapat dua jenis statement yang ditunjukkan pada kode sebelumnya, yaitu di baris 4 dan 5. Sebagian besar statement diakhiri oleh tanda baca titik-koma (`;`).
-* Statement pada baris 4, menginstruksikan program untuk memanggil fungsi `printf()` yang terdapat pada library header `<stdio.h>` dan digunakan untuk mencetak output pada layar. Dalam hal ini, yang dicetak adalah **"Hello World\n"**. Tanda `\n` sendiri berperan sebagai new line.  
-* Statement baris 5, disebut _return statement_. Perintah `return 0` sendiri berguna untuk mengakhiri program dan menandakan bahwa program berhasil dieksekusi.  
+Terdapat dua jenis statement yang ditunjukkan pada kode sebelumnya, yaitu di baris 5 dan 6. Sebagian besar statement diakhiri oleh tanda baca titik-koma (`;`).
+* Statement pada baris 5, menginstruksikan program untuk memanggil fungsi `printf()` yang terdapat pada library header `<stdio.h>` dan digunakan untuk mencetak output pada layar. Dalam hal ini, yang dicetak adalah **"Hello World\n"**. Tanda `\n` sendiri berperan sebagai new line.  
+* Statement baris 6, disebut _return statement_. Perintah `return 0` sendiri berguna untuk mengakhiri program dan menandakan bahwa program berhasil dieksekusi.  
 
 ## 1.3. Komentar  
 Komentar atau yang biasa disebut _comment_ merupakan bagian dari program yang **tidak akan dieksekusi**. Digunakan untuk mendeskripsikan program yang sedang dibuat agar bisa dipahami oleh programmer lainnya. Terdapat 2 jenis :  
