@@ -43,7 +43,7 @@ int main()
 Baris pertama disebut sebagai _preprocessor directive_. Dalam hal ini, yang dipakai adalah `#include` yang menyertakan file header `<stdio.h>`. File header ini merupakan **library** bawaan yang berisi fungsi-fungsi penting yang diperlukan oleh program. Berdasarkan kode sebelumnya, jika tidak menggunakan library `<stdio.h>`, maka kalimat **Hello World** tidak akan bisa dicetak karena `printf()` tidak dipahami oleh compiler.  
 
 ### B. Fungsi main()  
-Merupakan fungsi utama yang harus ada dan dijalankan pertama kali. Pada kode sebelumnya, fungsi `main()` ditunjukkan pada baris ketiga sampai enam.  
+Merupakan fungsi utama yang harus ada dan dijalankan pertama kali. Pada kode sebelumnya, fungsi `main()` ditunjukkan pada baris ketiga sampai tujuh.  
 ```c
 int main()
 {
