@@ -21,7 +21,7 @@ Berikut adalah langkah langkah installasi MinGW untuk OS Windows:
 11. Lalu klik "Path" pada kolom "System variables" dan klik edit
 12. Klik New dan lakukan paste directory yang telah kalian copy
 
-Video Tutorial Installasi MinGW:
+Video Tutorial Installasi MinGW
 https://www.youtube.com/watch?v=sXW2VLrQ3Bs
 
 # 3. IDE untuk C
