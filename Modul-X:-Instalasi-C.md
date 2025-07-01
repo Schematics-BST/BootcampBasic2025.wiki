@@ -12,15 +12,8 @@ Berikut adalah langkah langkah installasi MinGW untuk OS Windows:
 2. Buka MinGW Installer yang sudah di unduh
 3. Klik Install (Opsional: Ubah directory instalasi)
 4. Setelah itu kalian akan di sambut dengan MinGW Installation Manager, disini disarankan agar kalian melakukan mark for installation di semua package
-![image](https://github.com/user-attachments/assets/fe310a8b-7008-4d2c-88d4-c53cc819bf5b)
-
 5. Lalu pergi ke tombol "Installation" di pojok kiri atas dan klik apply changes
-![image](https://github.com/user-attachments/assets/2f7fd21c-dfde-49b1-b9f6-45156aa44885)
-![image](https://github.com/user-attachments/assets/c1e40ec9-b7fc-4cc0-9fb0-b7b82a8d467e)
-
 6. Setelah Installasi sudah terselesaikan, tutup installernya dan pergi ke directory MinGW
-
-
 7. Masuk ke dalam folder bin di dalam directory MinGW (/MinGW/bin/), lakukan copy pada directorynya
 8. Lakukan right click pada Windows logo pada taskbar dan click "System"
 9. Kalian akan disambut dengan detail dari system, disini kalian click "Advanced System Settings"
