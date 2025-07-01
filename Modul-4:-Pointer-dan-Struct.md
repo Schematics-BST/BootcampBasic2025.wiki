@@ -1,10 +1,10 @@
 # Daftar Isi
-1. Pointer
-    1. Variabel Pointer
-    2. Pointer Array dan Fungsi
-2. Struct
-    1. Deklarasi dan Variabel
-    2. Array of Struct
+1. [Pointer](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#1-pointer)
+    1. [Variabel Pointer](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#11-variabel-pointer)
+    2. [Pointer Array dan Fungsi](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#12-pointer-array-dan-fungsi)
+2. [Struct](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#2-struct)
+    1. [Deklarasi dan Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#21-deklarasi-dan-variabel-struct)
+    2. [Array of Struct](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#22-array-of-struct)
 
 # 1. Pointer
 *Pointer adalah variabel khusus yang digunakan untuk menyimpan alamat memori dari variabel lain. Dengan menggunakan pointer, kita dapat mengakses data secara tidak langsung, sehingga menawarkan fleksibilitas tinggi dalam pemrograman.*
