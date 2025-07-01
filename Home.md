@@ -74,7 +74,7 @@
     1. [Deklarasi dan Variabel](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#21-deklarasi-dan-variabel-struct)
     2. [Array of Struct](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-4:-Pointer-dan-Struct#22-array-of-struct)
 
-### Modul X: Instalasi C
-1. Pengenalan MinGW
-2. Instalasi MinGW
-3. IDE untuk C
+### [Modul X: Instalasi C](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C)
+1. [Pengenalan MinGW](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C#1-pengenalan-mingw)
+2. [Instalasi MinGW](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C#2-instalasi-mingw)
+3. [IDE untuk C](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C#3-ide-untuk-c)
