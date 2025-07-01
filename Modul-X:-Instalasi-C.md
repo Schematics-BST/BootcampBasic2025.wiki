@@ -1,7 +1,7 @@
 # Daftar Isi
-1. Pengenalan MinGW
-2. Instalasi MinGW
-3. IDE untuk C
+1. [Pengenalan MinGW](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C#1-pengenalan-mingw)
+2. [Instalasi MinGW](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C#2-instalasi-mingw)
+3. [IDE untuk C](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-X:-Instalasi-C#3-ide-untuk-c)
 
 # 1. Pengenalan MinGW
 MinGW adalah singkatan dari Minimalist GNU for Windows, yaitu sebuah kumpulan development tools (terutama compiler seperti GCC) yang memungkinkan kita untuk meng-compile program C, C++, dan bahasa lainnya di OS Windows
