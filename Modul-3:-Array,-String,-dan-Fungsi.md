@@ -1,5 +1,5 @@
 # Daftar Isi
-1. Array
+1. [Array](https://github.com/Schematics-BST/BootcampBasic2025/wiki/Modul-3:-Array,-String,-dan-Fungsi#1-array)
     1. Deklarasi Array
     2. Dimensi Array
 2. String
