@@ -33,4 +33,6 @@ Berikut adalah langkah langkah Installasi Visual Studio Code untuk pemrograman m
 2. Unduh dan instal sesuai dengan sistem operasi yang digunakan
 3. Buka VSCode, lalu buka Extensions (Ctrl+Shift+X)
 4. Cari ekstensi "C/C++" yang dikembangkan oleh Microsoft dan install ekstensi tersebut
+<img width="763" height="180" alt="image" src="https://github.com/user-attachments/assets/05536bdf-a2fd-4925-af1a-8e3a6143f69c" />
+
 
