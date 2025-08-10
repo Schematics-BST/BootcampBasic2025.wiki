@@ -8,7 +8,7 @@ MinGW adalah singkatan dari Minimalist GNU for Windows, yaitu sebuah kumpulan de
 
 # 2. Instalasi MinGW
 Berikut adalah Video Installasi MinGW:
-
+https://drive.google.com/file/d/1oggR9FyIvqh0D27DF3bRqAbD6luE3xhh/view?usp=sharing
 
 Berikut adalah langkah langkah installasi MinGW untuk OS Windows:
 1. Unduh MinGW Setup Installer menggunakan link: https://sourceforge.net/projects/mingw/
@@ -32,6 +32,7 @@ https://www.youtube.com/watch?v=sXW2VLrQ3Bs
 Untuk membuat program menggunakan bahasa C, Anda memerlukan sebuah Integrated Development Environment (IDE) yang dapat mempermudah proses penulisan, kompilasi, dan debugging kode. Salah satu editor teks yang sangat populer dan dapat digunakan untuk pengembangan bahasa C adalah Visual Studio Code (VSCode) yang juga dapat digunakan sebagai IDE dengan menggunakan konfigurasi dan ekstensi yang diperlukan.
 
 Berikut adalah Video Installasi Visual Studio Code untuk pemrograman menggunakan C:
+https://drive.google.com/file/d/1oggR9FyIvqh0D27DF3bRqAbD6luE3xhh/view?usp=sharing
 
 Berikut adalah langkah langkah Installasi Visual Studio Code untuk pemrograman menggunakan C:
 1. Kunjungi situs resmi VSCode: https://code.visualstudio.com/
